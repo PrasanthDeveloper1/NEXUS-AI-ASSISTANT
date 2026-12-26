@@ -1,0 +1,170 @@
+{
+  "totalModules": 132,
+  "totalEdges": 363,
+  "topHubs": [
+    {
+      "file": "companion/src/reflex/jev.js",
+      "importedByCount": 10
+    },
+    {
+      "file": "companion/src/tasks/projects.js",
+      "importedByCount": 8
+    },
+    {
+      "file": "companion/src/memory.js",
+      "importedByCount": 6
+    },
+    {
+      "file": "companion/src/wav.js",
+      "importedByCount": 5
+    },
+    {
+      "file": "companion/src/guide/verify.js",
+      "importedByCount": 5
+    },
+    {
+      "file": "companion/src/guide/pointing.js",
+      "importedByCount": 5
+    },
+    {
+      "file": "companion/src/ask-error.js",
+      "importedByCount": 4
+    },
+    {
+      "file": "companion/src/guide/settle.js",
+      "importedByCount": 4
+    },
+    {
+      "file": "companion/src/guide/solve.js",
+      "importedByCount": 4
+    },
+    {
+      "file": "companion/src/tasks/journal.js",
+      "importedByCount": 4
+    },
+    {
+      "file": "companion/src/screen.js",
+      "importedByCount": 3
+    },
+    {
+      "file": "companion/src/reflex/focus-guard.js",
+      "importedByCount": 3
+    },
+    {
+      "file": "companion/src/guide/assignment-capture.js",
+      "importedByCount": 3
+    },
+    {
+      "file": "companion/src/guide/capture-model.js",
+      "importedByCount": 3
+    },
+    {
+      "file": "companion/src/recall/chats.js",
+      "importedByCount": 3
+    }
+  ],
+  "externalDependencies": [
+    {
+      "package": "fs",
+      "count": 42
+    },
+    {
+      "package": "path",
+      "count": 42
+    },
+    {
+      "package": "crypto",
+      "count": 14
+    },
+    {
+      "package": "child_process",
+      "count": 14
+    },
+    {
+      "package": "electron",
+      "count": 12
+    },
+    {
+      "package": "os",
+      "count": 6
+    },
+    {
+      "package": "http",
+      "count": 3
+    },
+    {
+      "package": "@google/genai",
+      "count": 3
+    },
+    {
+      "package": "https",
+      "count": 2
+    },
+    {
+      "package": "url",
+      "count": 2
+    },
+    {
+      "package": "openai",
+      "count": 2
+    },
+    {
+      "package": "pdf-parse",
+      "count": 1
+    },
+    {
+      "package": "mammoth",
+      "count": 1
+    },
+    {
+      "package": "node:child_process",
+      "count": 1
+    },
+    {
+      "package": "node:perf_hooks",
+      "count": 1
+    },
+    {
+      "package": "@anthropic-ai/sdk",
+      "count": 1
+    },
+    {
+      "package": "stream/promises",
+      "count": 1
+    },
+    {
+      "package": "stream",
+      "count": 1
+    },
+    {
+      "package": "onnxruntime-node",
+      "count": 1
+    },
+    {
+      "package": "zlib",
+      "count": 1
+    },
+    {
+      "package": "openai/uploads",
+      "count": 1
+    },
+    {
+      "package": "sherpa-onnx-node",
+      "count": 1
+    },
+    {
+      "package": "events",
+      "count": 1
+    },
+    {
+      "package": "sql.js",
+      "count": 1
+    },
+    {
+      "package": "net",
+      "count": 1
+    }
+  ],
+  "cyclesCount": 0,
+  "cycles": []
+}

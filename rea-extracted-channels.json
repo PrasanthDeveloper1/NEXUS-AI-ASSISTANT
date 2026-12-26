@@ -1,0 +1,5804 @@
+{
+  "totalChannels": 112,
+  "channels": [
+    {
+      "channel": "'home:' + name",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_996c3694f453263db477f8685404b44e05a611eb28303ffd7718e70ba39fa1d4",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/home/preload.js",
+          "startLine": 2,
+          "endLine": 2
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "channel",
+      "sides": [
+        "renderer",
+        "main"
+      ],
+      "modes": [
+        "listen",
+        "handle"
+      ],
+      "handlerCount": 1,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 2,
+      "handlers": [
+        {
+          "nodeId": "jag_node_e8c4cb7a725add7be527bc9e6e846ca822286aa4833054a1b0e80a5c1ac51982",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_767db7b24cb8d3962cbc8e423f8eb218c42e399f63688b6e3b476511321b6205",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "listen",
+          "source": "companion/home/preload.js",
+          "startLine": 26,
+          "endLine": 26
+        },
+        {
+          "nodeId": "jag_node_d7666d24de29545712d73a20747a41502fc56822c42d602f96abba04aa410181",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "listen",
+          "source": "companion/preload.js",
+          "startLine": 65,
+          "endLine": 65
+        }
+      ]
+    },
+    {
+      "channel": "companion:ai:ready",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_57e4a02136fea945aacc3e33d7e2e12de305b42ca1d4389c93b5a4ec982b9fae",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 20,
+          "endLine": 20
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:ask",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_f04dd6264897c2759124bf6c5dd127ffc2a899df317848ddb120008a34abafd7",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 16,
+          "endLine": 16
+        }
+      ]
+    },
+    {
+      "channel": "companion:assignment:bench",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_9ef2789121c4837a2ef3a9872e6060e4b4d41706497e6c27cf8400a71934b500",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 60,
+          "endLine": 60
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:assignment:painted",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_6c557d4d04d133b092f1f51344b426362bf5a541b2b66c702cc6cb561b2cf522",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 59,
+          "endLine": 59
+        }
+      ]
+    },
+    {
+      "channel": "companion:capture:state",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_465aac7d1f3f8e8c1082dba7b2fd8d4276d7721ddb483a83ab0f2bbb6ced0425",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 18,
+          "endLine": 18
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:capture:toggle",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_03258e5ccfa2759f44ed44ce6f508320f164ed3d6c2cbdee2763898e7c9790a4",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 17,
+          "endLine": 17
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:deep:query",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_e448c391c3d1bcc2dd531bc4f221844dbe13e0d9129fa6fed89b0884c5a7c722",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 24,
+          "endLine": 24
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:desktop:tour",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_345a74e999cf203dd30e9d183d8c0abf3142c21c102a978538d2b7360cb59c51",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 21,
+          "endLine": 21
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:file:ask",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_0768a6d41265208479d536495c08c0c890397f7c6323ee88deb804aff2092e58",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 57,
+          "endLine": 57
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:ask",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_f238181313cb31a7dc27152e77ac271d1e84a065059e868cd3e7a8d08da8e5d8",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 38,
+          "endLine": 38
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:dismiss",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_47aafb776b14e5e33a1341750c5cba6f6dc0515f6de352c5cb9ac346418c388c",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 44,
+          "endLine": 44
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:keep",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_a277d14c27090704e855f39f6e0ce889ecb2ced304d7bbbbd66c222da4313dcb",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 45,
+          "endLine": 45
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:skip",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_ae4fe8c10bd51061fa1d7df350b0e6d67250ca06cdc0f431775f48c590169bf8",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 46,
+          "endLine": 46
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:warm",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_6999c8e65e2535066ddcea14f97b677157adb9d01865a63e428b78c3ca45097b",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 40,
+          "endLine": 40
+        }
+      ]
+    },
+    {
+      "channel": "companion:keys:release",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_69913279b9c585a5dcfc018f81720772eb061b7b5f115b017ce876f86a238a21",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 36,
+          "endLine": 36
+        }
+      ]
+    },
+    {
+      "channel": "companion:knot:at",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_99e7fcd512b20aec796676002a2711fec54e40e089824da6491659d46fe48ecf",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 52,
+          "endLine": 52
+        }
+      ]
+    },
+    {
+      "channel": "companion:knot:corner:set",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_8dfdaccf7afeca020419a3dded7eab65f2a8002185b769276135012c90e67093",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 48,
+          "endLine": 48
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:knot:pos:set",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_d74edf992ae1661d491152f2cc57939e05f05908db25940c956aeadd7471af26",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 50,
+          "endLine": 50
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:log",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_9211c10633c8e3b6669971763ee0bcc7d8ad95dea16c1106c57b464e6423202e",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 58,
+          "endLine": 58
+        }
+      ]
+    },
+    {
+      "channel": "companion:mic:pcm",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_1c367e564189d5667dbe834339256a4809e686025f9899ba9714df8a7375b9f5",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 25,
+          "endLine": 25
+        }
+      ]
+    },
+    {
+      "channel": "companion:mouse:ignore",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_29ea1c8ccbc527ae33b30196e031f1d8376a56c073a352536cb672c974068548",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 28,
+          "endLine": 28
+        }
+      ]
+    },
+    {
+      "channel": "companion:mouse:note",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_2785536925a1ca1ee5a8960fc303f71ea09a7ce4c3db720f73848b3c321bdd51",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 30,
+          "endLine": 30
+        }
+      ]
+    },
+    {
+      "channel": "companion:nus-context:status",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_3fa7037aaff223d201e252368a0d8a521d69a644fcca77bb5724bb072290f72f",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 22,
+          "endLine": 22
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:open-pane",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_0ce5a0da1f22c391442622e4388a397cb1994619dce2071442ed8f8a028fec17",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 53,
+          "endLine": 53
+        }
+      ]
+    },
+    {
+      "channel": "companion:pack:status",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_364ce426545766971a9489831180c20061b33a538275b63f1cbe9039c00d8c36",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 19,
+          "endLine": 19
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:ptt:pcm",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_57dfe437f78915a478544f25d936eadcddeb155558525f5c4d06758a1012a358",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 26,
+          "endLine": 26
+        }
+      ]
+    },
+    {
+      "channel": "companion:settings:get",
+      "sides": [
+        "main",
+        "renderer"
+      ],
+      "modes": [
+        "handle",
+        "invoke"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_19b886bcbf1e883e731f341986299e2aea4b8161b9342c4c7de7fe56add47f67",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "companion/index.js",
+          "startLine": 1323,
+          "endLine": 1323,
+          "invocationLocation": {
+            "end": {
+              "column": 222,
+              "line": 1326
+            },
+            "start": {
+              "column": 2,
+              "line": 1326
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_8c41ffc85729d1fb234b50d6357d2fe4c4db76e7344424cdb470b501a95df08d",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "companion/index.js",
+          "startLine": 1323,
+          "endLine": 1323,
+          "handlerLocation": {
+            "end": {
+              "column": 172,
+              "line": 1323
+            },
+            "start": {
+              "column": 53,
+              "line": 1323
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 222,
+              "line": 1326
+            },
+            "start": {
+              "column": 2,
+              "line": 1326
+            }
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "nodeId": "jag_node_5d6e20c3f25e4b658180c4611d541498adb05f02b73ac151a3499a90f47eee65",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 11,
+          "endLine": 11
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:settings:open",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_7729f3eb3ed9296e916404dee45d184e95b687cdd4a98a2d0b92453ac48c4857",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 14,
+          "endLine": 14
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:settings:set",
+      "sides": [
+        "main",
+        "renderer"
+      ],
+      "modes": [
+        "handle",
+        "invoke"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_2ffc1e5310979f51cb0f3a0ab1cb41d14a536a21e3fba39b8f8cb7fbb50fff20",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "companion/index.js",
+          "startLine": 1323,
+          "endLine": 1323,
+          "handlerLocation": {
+            "end": {
+              "column": 172,
+              "line": 1323
+            },
+            "start": {
+              "column": 53,
+              "line": 1323
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 103,
+              "line": 1329
+            },
+            "start": {
+              "column": 2,
+              "line": 1329
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_82ac7e3512dfd064a07579e8a800b60d3e368f61bb019eaf6500518c31a91f75",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "companion/index.js",
+          "startLine": 1323,
+          "endLine": 1323,
+          "invocationLocation": {
+            "end": {
+              "column": 103,
+              "line": 1329
+            },
+            "start": {
+              "column": 2,
+              "line": 1329
+            }
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "nodeId": "jag_node_51075c0ab273ffb8c277848bfae979d2fafe72504a1e69185a80e9310427a102",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 12,
+          "endLine": 12
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:shortcut:assist:set",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_2d5d8815d9189bf9020fe7ec4c0180af04d14f28408ccd622d57d58113a62ca6",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 15,
+          "endLine": 15
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:spar:reset",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_211466587a2342652def968f97c6262d9e837eb3117ed707baba48a4fe976405",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 23,
+          "endLine": 23
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:strand:arrived",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_aa5d6f8942e6277b4d339743ee2659f24cd4ea4da3ffc76fad3997be03bf65a8",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 47,
+          "endLine": 47
+        }
+      ]
+    },
+    {
+      "channel": "companion:system:pcm",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_2c90c7d93a291821cc97fd113f2f0e91f523e4bea8df1815e4385b6f273189bc",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 27,
+          "endLine": 27
+        }
+      ]
+    },
+    {
+      "channel": "companion:touchpad:event",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_d91c9c8db859568c9d500d3e86f2fbfd7b4c24a920912dd30b93e1eb5cf4b674",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/touch-pad-preload.js",
+          "startLine": 5,
+          "endLine": 5
+        }
+      ]
+    },
+    {
+      "channel": "companion:touchpad:focus",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_027a25a0d21fe308aca6655eb42368e8bef0d1cb8bb21da561003c56fdb34236",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 34,
+          "endLine": 34
+        }
+      ]
+    },
+    {
+      "channel": "companion:touchpad:rects",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_98c246059385108274906b47dd9f49e51589ce38767c16c16a479d9a34b66611",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 32,
+          "endLine": 32
+        }
+      ]
+    },
+    {
+      "channel": "companion:touchpad:seen",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_27cbcbabb99b29e29a03da52233cff4057d76f115f2b72c59e27852a345b0b44",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 33,
+          "endLine": 33
+        }
+      ]
+    },
+    {
+      "channel": "companion:voice:say",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "invoke"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 1,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [],
+      "invocations": [
+        {
+          "nodeId": "jag_node_e92cc7716c30a93819737d5fc304b2acc2bbdcae8e3c08a2b0a334a787234ca9",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "invoke",
+          "source": "companion/preload.js",
+          "startLine": 42,
+          "endLine": 42
+        }
+      ],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "companion:voice:stop",
+      "sides": [
+        "renderer"
+      ],
+      "modes": [
+        "send"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_2d07ae0b84ea84758c56a9119d3754898f8edf0be28bb62336288d985319cf65",
+          "kind": "ipc-channel",
+          "side": "renderer",
+          "mode": "send",
+          "source": "companion/preload.js",
+          "startLine": 43,
+          "endLine": 43
+        }
+      ]
+    },
+    {
+      "channel": "companion/home/preload.js",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "unknown"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_d39a4da94792aa8fba3125e38470545165a714ad363ad982a5f713ef838c45d7",
+          "kind": "electron-preload",
+          "side": "main",
+          "mode": "unknown",
+          "source": "src/main-companion.js",
+          "startLine": 208,
+          "endLine": 209
+        }
+      ]
+    },
+    {
+      "channel": "home:account:cancel",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_61bb802b888d2ac306e7b4c633402dc4fad584b9cfcfe2cbc40242fcab5a5bf6",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 94,
+              "line": 370
+            },
+            "start": {
+              "column": 2,
+              "line": 370
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_f25da3bb91dd3005a4694534720dc2e140bc16867dc02825d22acb470b32bfd0",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 94,
+              "line": 370
+            },
+            "start": {
+              "column": 2,
+              "line": 370
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:delete",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_5d96002cdebc47e25093ee2c839b811b9ca561b25ac7b20da5cf34834b72d5cc",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 234,
+              "line": 376
+            },
+            "start": {
+              "column": 2,
+              "line": 376
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_e475cf216a5e2e7821bff5228dc6881c9e27903c3adb1a87e68dbe6fe7cfc100",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 234,
+              "line": 376
+            },
+            "start": {
+              "column": 2,
+              "line": 376
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:dismiss",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_a70c9e55449180f97724260bde0529d45c101b7b77225bd7200f6114f3be3303",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 118,
+              "line": 377
+            },
+            "start": {
+              "column": 2,
+              "line": 377
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_ab722bfe9b8dd03921e7aa7bfbaac8d881bf8c0a64022a216127e62044dae1e4",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 118,
+              "line": 377
+            },
+            "start": {
+              "column": 2,
+              "line": 377
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:link",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_121f1fafa424161785a75c95d0a195b5a86fc051d46dfd4ab8f0c89a5471dcda",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 113,
+              "line": 373
+            },
+            "start": {
+              "column": 2,
+              "line": 373
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_85f88523b8a534b45b3bd94c76ae9531d14813918f762f446a54170448a21d79",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 113,
+              "line": 373
+            },
+            "start": {
+              "column": 2,
+              "line": 373
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:signin",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_ed3bfa761beb2af90c58e799e5beeecc1d796301fd0854cfd13aa017dcd675da",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 369
+            },
+            "start": {
+              "column": 2,
+              "line": 365
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_eff5b68fed032fb2e631ca1a8f467f405ae74ce6b7f3f692f2491e320e40555d",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 369
+            },
+            "start": {
+              "column": 2,
+              "line": 365
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:signout",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_adfb4889e2fd6e6580ed7eaaa7580344e0b24f50a155c60e73768cb325785ef5",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 128,
+              "line": 371
+            },
+            "start": {
+              "column": 2,
+              "line": 371
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_f7fa4f0fb072c00e40cab2edef6655bbafb50d283d4536e318559286f2ba4dc3",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 128,
+              "line": 371
+            },
+            "start": {
+              "column": 2,
+              "line": 371
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:status",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_87a8931714012a285215e75379d724812425c64111a3c503e072159566db198f",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 45,
+              "line": 364
+            },
+            "start": {
+              "column": 2,
+              "line": 364
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d27d8edacb1998e9620ae281eda467d79ca28cfdbfcf4e4e4c07cbb11ee1c589",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 45,
+              "line": 364
+            },
+            "start": {
+              "column": 2,
+              "line": 364
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:sync",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_22aea8d3a8af3578414048df779f78164257cf57a8101bad14686bda220ba1fd",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 105,
+              "line": 374
+            },
+            "start": {
+              "column": 2,
+              "line": 374
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_bb9832ce7a6c05a10a09591dd2ff3b163f19d7c823051d9868669e13ab698004",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 105,
+              "line": 374
+            },
+            "start": {
+              "column": 2,
+              "line": 374
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:sync-now",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_3ee72c55c1b8dcf38348fc33e01efac607fa6318a31b1d60ed3140360f7dbf22",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 97,
+              "line": 375
+            },
+            "start": {
+              "column": 2,
+              "line": 375
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_f0278f786b93e416be4d3e4648345d0984b2e6d62dfb6c61422755fdfb4ce55f",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 97,
+              "line": 375
+            },
+            "start": {
+              "column": 2,
+              "line": 375
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:account:unlink",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_48683f097b2b5d354184e053aeda88b8dae2ebd7f64b0fc08cc0022eefd21629",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 97,
+              "line": 372
+            },
+            "start": {
+              "column": 2,
+              "line": 372
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_967c32af9142204f0ad3804e01420354528789ffd233e8bc409f0cdb7bf144fd",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 97,
+              "line": 372
+            },
+            "start": {
+              "column": 2,
+              "line": 372
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:activity",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_4a4d9eb00b6507d41f7dea7286af12e43604b24e0aa004864925de6d95d1e64e",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 53,
+              "line": 426
+            },
+            "start": {
+              "column": 2,
+              "line": 426
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_8c92d12495885f062a9f71ffc375dd85780817c786f039c552261bca4731dd4d",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 53,
+              "line": 426
+            },
+            "start": {
+              "column": 2,
+              "line": 426
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:control",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_69504edf78dd43a396a6386db2c0f1541ae0c1c894fbff37d6d44d4faadddea1",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 461
+            },
+            "start": {
+              "column": 2,
+              "line": 456
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_c7a4538309b26e73ce2ff33ec9333df1605f267cce4218313fcbe95189ababe6",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 461
+            },
+            "start": {
+              "column": 2,
+              "line": 456
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:feedback:send",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_ad851da09432defcac9c570024755260faf20819628ae32976ae1934df4f33a7",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 193,
+              "line": 360
+            },
+            "start": {
+              "column": 2,
+              "line": 360
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d5a3270d84a10ee67697f5239c7064fdcea47086850404a06a3c64c06400add2",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 193,
+              "line": 360
+            },
+            "start": {
+              "column": 2,
+              "line": 360
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:feedback:status",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_7cfb851ec47f13b9df25be1899e29e8f45c0a1bd4676fe1a89bb2ab2b6d16671",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 57,
+              "line": 361
+            },
+            "start": {
+              "column": 2,
+              "line": 361
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_98146b1cd084450d1f846e530020f4dd2744b0b25b52cad820b46bc21e684104",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 57,
+              "line": 361
+            },
+            "start": {
+              "column": 2,
+              "line": 361
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:folders:add",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_4fee40aafe4ca63391bf526757ba17929850e568d277efa9f8d438ae10d75a30",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 234,
+              "line": 438
+            },
+            "start": {
+              "column": 2,
+              "line": 438
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_f3f9941dbd879219cee357a8d47ec9ca0b15c40d19de57d8e36a57e0cb390564",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 234,
+              "line": 438
+            },
+            "start": {
+              "column": 2,
+              "line": 438
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:folders:list",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_1583bed596038c07fd7a6191eb1d2b64604b539d6151e0a4129424169d867f01",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 103,
+              "line": 437
+            },
+            "start": {
+              "column": 2,
+              "line": 437
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_a65995ba91e4a565129ec64f7d60ba586f30cfa9fbb7f7e26708890599640104",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 103,
+              "line": 437
+            },
+            "start": {
+              "column": 2,
+              "line": 437
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:folders:reindex",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_b72c8f429a6411976fb29bdb74cbed661676a623d50f7eaee09c93e806b67d1a",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 67,
+              "line": 441
+            },
+            "start": {
+              "column": 2,
+              "line": 441
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d42438eb118ae5ce7111387aa0836b55e0181aae4391174500afbadd7ccd4f93",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 67,
+              "line": 441
+            },
+            "start": {
+              "column": 2,
+              "line": 441
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:folders:remove",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_a55b5e09ece553be9b78be8a3e3d4dfed2d316135ddaa8c1c9c80f10291f1182",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 65,
+              "line": 439
+            },
+            "start": {
+              "column": 2,
+              "line": 439
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d7c519a39b3aa9fa4e1194ff04c55ae314813e5316052f43033d9eea2513f0de",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 65,
+              "line": 439
+            },
+            "start": {
+              "column": 2,
+              "line": 439
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:folders:toggle",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_3e6023addb40075c2fbf63e7eb337c3009a40af41c729b2887917ac1e276db79",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 85,
+              "line": 440
+            },
+            "start": {
+              "column": 2,
+              "line": 440
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_a5ca96490b48cfe8a5f73820dc1841abb96bc2c8b1cd0c26f6446bd8f7a0f6f6",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 85,
+              "line": 440
+            },
+            "start": {
+              "column": 2,
+              "line": 440
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:intents",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_3d3b57b5f49fd96793565e4213e0969bdb1e9f639eae9cb1312a549d47ae6e4c",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 39,
+              "line": 442
+            },
+            "start": {
+              "column": 2,
+              "line": 442
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_edcb9dd9776f267f49c7cb9053ea8a98f1d0e4d2e0ca12c87b8d9ff40b231b62",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 39,
+              "line": 442
+            },
+            "start": {
+              "column": 2,
+              "line": 442
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:keeps:forget",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_0172a982b59117fee78cf553d4542a7b624d1d63c2e5f0ab88875ecdc1667249",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 102,
+              "line": 402
+            },
+            "start": {
+              "column": 2,
+              "line": 402
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_676e20f86fbd4bcd648117378f719016d021752bdb8bff7550e2176fc5feae7d",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 102,
+              "line": 402
+            },
+            "start": {
+              "column": 2,
+              "line": 402
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:keeps:list",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_37d7ff3d4f3b3aabf8e172fa0b43e8706a65c165ba57d90804655ba550549dc6",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 52,
+              "line": 401
+            },
+            "start": {
+              "column": 2,
+              "line": 401
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_eeee1ef159ffaf5d254a69193e4eabf5c853ef32cd0f8e0113250abe7f2bfe34",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 52,
+              "line": 401
+            },
+            "start": {
+              "column": 2,
+              "line": 401
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:keys:test",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_c50f5949c9a1e6d43bb27a34dd5010c9b9e47b9535411e36856dfa503acac599",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 66,
+              "line": 357
+            },
+            "start": {
+              "column": 2,
+              "line": 357
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_f90d4d3b7440e5cd8d7b00961f462ec6d8e9e02faf8a0bbd225a80e038901352",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 66,
+              "line": 357
+            },
+            "start": {
+              "column": 2,
+              "line": 357
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:knot:word",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_75f5fa35953e5fb3f532a8cd8b942dad7878173b5039f51cb0f644674eeaec91",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 54,
+              "line": 382
+            },
+            "start": {
+              "column": 2,
+              "line": 382
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d4e70c0ab9eff2018e83fb383db26e3bb93f98129c917e520644d54d0af80a1d",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 54,
+              "line": 382
+            },
+            "start": {
+              "column": 2,
+              "line": 382
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:map:get",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_4226bb8a4b6688412d018dfc38ef891556886efe9ef37978f18f8832dda20ea4",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 160,
+              "line": 449
+            },
+            "start": {
+              "column": 2,
+              "line": 449
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_e19cf77e288ce2aa606c12eee64edcda2d7d928b884d670486ef489f0977ca66",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 160,
+              "line": 449
+            },
+            "start": {
+              "column": 2,
+              "line": 449
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:map:set",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_4d1b3a46479c11a2e5ece113b49dc20dd408cf91d6f12cd8118bde971b635e45",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 455
+            },
+            "start": {
+              "column": 2,
+              "line": 450
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_823fbeeb6830eb731ef9f5f4a15f82a164030cbf23c5732e78c6b56b1b194b5a",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 455
+            },
+            "start": {
+              "column": 2,
+              "line": 450
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:memory:add",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_8d1fe91934325559436cf9860fefb7aee9fab1d3e47f9ca7912d1aa016cdeb44",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 172,
+              "line": 406
+            },
+            "start": {
+              "column": 2,
+              "line": 406
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_e3907981af07884f4a9f2a1906b855e0c0d6727eea5a7c60405cb9bf7812121d",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 172,
+              "line": 406
+            },
+            "start": {
+              "column": 2,
+              "line": 406
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:memory:forget-source",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_32be528a728568fd8b6b25c9236fbeb9686217eb944620efa39d2d3f72c5d52f",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 136,
+              "line": 409
+            },
+            "start": {
+              "column": 2,
+              "line": 409
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_87efd207b2d4141e9979f4d740e7b71ed678a083fab4d20aefb6a8cbb0aede6a",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 136,
+              "line": 409
+            },
+            "start": {
+              "column": 2,
+              "line": 409
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:memory:import",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_1a9bd2d0452fef1af507aeb57ecb2a6af29d6c7e0f2083c6099154b91216c763",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 250,
+              "line": 408
+            },
+            "start": {
+              "column": 2,
+              "line": 408
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_48e82f56c4637a07b1a39ce6d3a5bfa59c4258c9a16f1d38dd14a16a57f58f46",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 250,
+              "line": 408
+            },
+            "start": {
+              "column": 2,
+              "line": 408
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:memory:panel",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_3fc0e51d2eb8f11622f945032c820343ced5605ebb8e49bd3330169250624b53",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 405
+            },
+            "start": {
+              "column": 2,
+              "line": 405
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_b28b8398cbd546a7f31d98b87bbf0cae2140f1f4a19cd5207b4129e03969dfd5",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 405
+            },
+            "start": {
+              "column": 2,
+              "line": 405
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:memory:prompt",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_5cd5497a17f754610515126ad35406760771dcfc117e0b2db429915655e6d198",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 62,
+              "line": 410
+            },
+            "start": {
+              "column": 2,
+              "line": 410
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_8eaf452713381011149739b99df2e94be22053838b8ed2711ccd53b6c4e2fc0b",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 62,
+              "line": 410
+            },
+            "start": {
+              "column": 2,
+              "line": 410
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:memory:remove",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_02c78638ef9e7776f4f6578377248e60aae987030f7d8d8319ec60616d52cb93",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 115,
+              "line": 407
+            },
+            "start": {
+              "column": 2,
+              "line": 407
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_eb9ec34676b870f7209c5a4008d59d947ed94a438cbb8f5505002911bc2aab39",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 115,
+              "line": 407
+            },
+            "start": {
+              "column": 2,
+              "line": 407
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:messages",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_afae43c88774c9b1ffaf803b1a00fdf94f1c5b17e4d5c029c88907f935383dfc",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 70,
+              "line": 387
+            },
+            "start": {
+              "column": 2,
+              "line": 387
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_ce39dcbf744eb509e9d6007bd6ced59cd7b571f5ec76648d810566861c0a2e76",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 70,
+              "line": 387
+            },
+            "start": {
+              "column": 2,
+              "line": 387
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:notes:list",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_2a424cd7fef788b396f6a3097a02fb3bfdaa6d3bf0d3f3959e67ccc00807a112",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 34,
+              "line": 436
+            },
+            "start": {
+              "column": 2,
+              "line": 436
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_a46f0ca4e0703ef75c7a8629b43b8b88d9d73acc6490a3ec61f36a81d50432b8",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 34,
+              "line": 436
+            },
+            "start": {
+              "column": 2,
+              "line": 436
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:open-external",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_2cffc37d1d1795240df932d3625e47d8aedbf44501afd44062799336ff554746",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 233,
+              "line": 444
+            },
+            "start": {
+              "column": 2,
+              "line": 444
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_465a6ba0645b6b7053f88e8310090a00e476e74e62c7c732dbbbedb115d38814",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 233,
+              "line": 444
+            },
+            "start": {
+              "column": 2,
+              "line": 444
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:project:continue",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_04a078eb04c4cb49d35d308c4a76874f4d3ed4f514f20e3e03073606433733f3",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 70,
+              "line": 381
+            },
+            "start": {
+              "column": 2,
+              "line": 381
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_09ec59d6947b19d4ca61d1fadeacfcae2869ecab6b922a5435b0bed998178cfe",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 70,
+              "line": 381
+            },
+            "start": {
+              "column": 2,
+              "line": 381
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:ptt:set",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_57fd1205a41a58e7648bef36b88a2a24d62f2ba716347ced4e01a4aa59d5a35d",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 107,
+              "line": 443
+            },
+            "start": {
+              "column": 2,
+              "line": 443
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_73a99983916f288aaee03ca6acaf8ca096b57c663e7339630eba78b3188ee894",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 107,
+              "line": 443
+            },
+            "start": {
+              "column": 2,
+              "line": 443
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:forget",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_49a941469bb3721b14fc295d2b9e14c8c25f789402ed4a54d52fd10d944f5e6d",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 67,
+              "line": 421
+            },
+            "start": {
+              "column": 2,
+              "line": 421
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_53719c947ea6994241291233e362bf70e86ed72496204f1bbd604d2ca2d40786",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 67,
+              "line": 421
+            },
+            "start": {
+              "column": 2,
+              "line": 421
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:import-file",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_1c270f9a83926f1f56f7c6dcd1bd9cdc3ce4afde3ff1c6c5f1fd50dc2cccf162",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 391,
+              "line": 417
+            },
+            "start": {
+              "column": 2,
+              "line": 417
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d7ceb354aca018413d98c78f03574f9acccfd375f9c16faa9ee67b6addfb85d0",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 391,
+              "line": 417
+            },
+            "start": {
+              "column": 2,
+              "line": 417
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:import-folder",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_5df441023415f44772d98d7f354b735883b2dc44b25cfdadf52d445c90bcd0f3",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 75,
+              "line": 416
+            },
+            "start": {
+              "column": 2,
+              "line": 416
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_6dc16202dea726090b3ff7c54ddc01d947ea3bca83d2cd156549a7b8fe54b520",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 75,
+              "line": 416
+            },
+            "start": {
+              "column": 2,
+              "line": 416
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:panel",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_20327517b1d9b83eac67fc72478b1c064f82993813e222c7d80aeb44f34d197e",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 413
+            },
+            "start": {
+              "column": 2,
+              "line": 413
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_7a7478dcaf320ddea2fe1e46358f3773ecd90ac67038e503d478a06af8251629",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 413
+            },
+            "start": {
+              "column": 2,
+              "line": 413
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:topics",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_bf4e0d764674c45b996c4ce63456d09315a08669e02888c69d1c8258e63d55b7",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 62,
+              "line": 418
+            },
+            "start": {
+              "column": 2,
+              "line": 418
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d5d8fe570d8594cdf422110b4bba203e596dcd274bae6d8ced65287ac2d1daf6",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 62,
+              "line": 418
+            },
+            "start": {
+              "column": 2,
+              "line": 418
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:vault",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_9c3970ced2931f04f2a4415e54695d50549eb929c0b3a6af94b0043906586c52",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 300,
+              "line": 414
+            },
+            "start": {
+              "column": 2,
+              "line": 414
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_b1d902ae83ae2a7fb252988955555003508b74c7233f23456c8b8bdbd9ee348b",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 300,
+              "line": 414
+            },
+            "start": {
+              "column": 2,
+              "line": 414
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:vault-clear",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_d0644eb843b278393001b9cfca759e486bf0b60406350c75f240bfc5c1f3f260",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 71,
+              "line": 415
+            },
+            "start": {
+              "column": 2,
+              "line": 415
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_ef39d993430770e6f4a560ca8063c4bc2abace119cf41ebca55b6a9b3459c717",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 71,
+              "line": 415
+            },
+            "start": {
+              "column": 2,
+              "line": 415
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:watch",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_4f126a686d3372d0704b3f8193d87646341c3ae2087dd37d212ca5faa44a4a5c",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 92,
+              "line": 419
+            },
+            "start": {
+              "column": 2,
+              "line": 419
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_854f94bdf18181899e03d1b1b294f85d663d4a75342340067823d58f971298c7",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 92,
+              "line": 419
+            },
+            "start": {
+              "column": 2,
+              "line": 419
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:recall:watch-folder",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_2e7ad0fab265c8157793b1897786362e1a0ba1188d72db191a910ea5f75a4b84",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 402,
+              "line": 420
+            },
+            "start": {
+              "column": 2,
+              "line": 420
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d0fb6102da1a443e32650a3249edc41be13e3f27339866e5c05d2e9be429421f",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 402,
+              "line": 420
+            },
+            "start": {
+              "column": 2,
+              "line": 420
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:reminders:list",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_01aa20d4842fabf23ff147290ca631e468b30ea93816acdabe54768c0677a552",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 428
+            },
+            "start": {
+              "column": 2,
+              "line": 428
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_71c10b6c050804cbd6fb9c958d589bee5c57308af1cd1a4122920d0792210527",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 428
+            },
+            "start": {
+              "column": 2,
+              "line": 428
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:reminders:remove",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_2b7245593c3eccd7647f73c640a26d0965ddb1ba1a47353cba349004e3ed957d",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 83,
+              "line": 429
+            },
+            "start": {
+              "column": 2,
+              "line": 429
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_c3727a994c44f23ade1520b289c7c130e4b89cb4a3a026ea9fcfcefbb0bc31f7",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 83,
+              "line": 429
+            },
+            "start": {
+              "column": 2,
+              "line": 429
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:routines:delete",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_ce4de36bae81942297f36e010d79aea2dc7909d2f16ae867fff95572d925ab36",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 435
+            },
+            "start": {
+              "column": 2,
+              "line": 431
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_dbcb371d14319cf37f8843f06729dc2b611dafc487aa32a224ec1c24bbc6587d",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 435
+            },
+            "start": {
+              "column": 2,
+              "line": 431
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:routines:list",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_4fc2937eb2f189ad5bd3786c786cf4ded1d8893125376797b12cb465e52ac8b7",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 65,
+              "line": 430
+            },
+            "start": {
+              "column": 2,
+              "line": 430
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_d49f34eb7b8f2d7cf21fad28563b62b921c82dec87fa9860ab6bef7c1223ca3d",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 65,
+              "line": 430
+            },
+            "start": {
+              "column": 2,
+              "line": 430
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:search",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_5a2216768fbc3d100d484bc9d5ed3a31a44a292c811b89dd4bc28f6fd55b3abc",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 94,
+              "line": 388
+            },
+            "start": {
+              "column": 2,
+              "line": 388
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_6543bda57766197d23c949d7b8314ae2e8d232a7c1a4a6e6d0019b115ea8e122",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 94,
+              "line": 388
+            },
+            "start": {
+              "column": 2,
+              "line": 388
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:session:export",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_8d95ce052d66a44ba97c6c2c0659bb243365090d4d15282bb20c813d3ed06db8",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 400
+            },
+            "start": {
+              "column": 2,
+              "line": 389
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_b675eb8a98acfa3d514d2105cb023ed593bc2aa8c21ca9ececd17f76420b8ea9",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 4,
+              "line": 400
+            },
+            "start": {
+              "column": 2,
+              "line": 389
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:sessions",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_1f29435d6767b8a1d9ef0411ec0ceffef4a42caf3784798bb3aa518edcd445f6",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 386
+            },
+            "start": {
+              "column": 2,
+              "line": 386
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_b4cde54a57bad15c57485ca4772d72090d1d496db5403d998908318f261700f8",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 386
+            },
+            "start": {
+              "column": 2,
+              "line": 386
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:settings:get",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_ab69957153dc3467ed6cc925649a2c770c37252fca8859753204fee6972fdd18",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 45,
+              "line": 353
+            },
+            "start": {
+              "column": 2,
+              "line": 353
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_f00a6a8316f379831d7c5a074f56ca1125b4a5ff764cc05a4624db7cb38ac8fc",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 45,
+              "line": 353
+            },
+            "start": {
+              "column": 2,
+              "line": 353
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:settings:set",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_546539c428ff3425a8303487ad5cfd64003e5fcdf5574b6dc21a0591c8a63486",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 44,
+              "line": 354
+            },
+            "start": {
+              "column": 2,
+              "line": 354
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_7d6034fb64df6114f9aebcbdb54ffa4b139e0b4c0f2a6b8630ca9265059f5eea",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 44,
+              "line": 354
+            },
+            "start": {
+              "column": 2,
+              "line": 354
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:stats:source",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_0c3f39f86318e7fa3b89a1573de0bc692e9e8e84a358b0c5300d74a751dc41e2",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 116,
+              "line": 356
+            },
+            "start": {
+              "column": 2,
+              "line": 356
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_c020ef5b7a649a2c67ee3598367e6fbff39b5892965d3d84ce2a599443449717",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 116,
+              "line": 356
+            },
+            "start": {
+              "column": 2,
+              "line": 356
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:status",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_d67502a0bec2565067488893ecd64cb4b9873a57d6f87c4134144508808db8a5",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 146,
+              "line": 352
+            },
+            "start": {
+              "column": 2,
+              "line": 342
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_df0c8d72f9c94f485c457decbc5a7e1c2f9d2a17b71bcebca574e71167bde10a",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 146,
+              "line": 352
+            },
+            "start": {
+              "column": 2,
+              "line": 342
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:task:action",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_b97f696dbbe1a091a9ec8f494aa2adbd9ab1c3b76cd8dae4a69ed773154624c0",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 58,
+              "line": 380
+            },
+            "start": {
+              "column": 2,
+              "line": 380
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_c92de8c1c2ec9a80600905536e379c94251a5dfb0a66ff7343d4770764f0ab40",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 58,
+              "line": 380
+            },
+            "start": {
+              "column": 2,
+              "line": 380
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:tasks:delete",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_769b2de600a300cd92f917c9d632c4b25013c5a47280570987f89c914d222124",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 63,
+              "line": 403
+            },
+            "start": {
+              "column": 2,
+              "line": 403
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_f035be31722fbeb1aa1ad4aed28e9a70837a300d23623dcb2fc6fd57b4f0ddc7",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 63,
+              "line": 403
+            },
+            "start": {
+              "column": 2,
+              "line": 403
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:tasks:list",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_9b7f7dc2553c2adf151ecdcaa71c88354e4dd0c7cdad383159d8aa26147a1975",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 56,
+              "line": 379
+            },
+            "start": {
+              "column": 2,
+              "line": 379
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_c560c628a943ac8b2c212f2dae38ebfe867934dc8ac6477db116722e0f36bbfa",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 56,
+              "line": 379
+            },
+            "start": {
+              "column": 2,
+              "line": 379
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:tour:skip",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_a7e2ee537d11650d72119c070164c5af7bc26e39a1c9be1abcaa3fd9f6856ac0",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 105,
+              "line": 385
+            },
+            "start": {
+              "column": 2,
+              "line": 385
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_c5f92ab2d3501061702aaa6ca4dedbd2a73c8ca0c6e0e420365ab7a89b94d246",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 105,
+              "line": 385
+            },
+            "start": {
+              "column": 2,
+              "line": 385
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:tour:start",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_62a5fa73510edc7d3b55af948dc19e6ca581a3c4e23271913dd75cc3af0183b2",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 97,
+              "line": 384
+            },
+            "start": {
+              "column": 2,
+              "line": 384
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_9b3ff4a2b8797ce2888d1c60469edc91751fbfd47a1510c2b971c8e5d5853a35",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 97,
+              "line": 384
+            },
+            "start": {
+              "column": 2,
+              "line": 384
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:tour:state",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_29bbfebc53e1fe4b9ba1092c99333a7474401564574066c8b952bc9b04caf0a6",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 56,
+              "line": 383
+            },
+            "start": {
+              "column": 2,
+              "line": 383
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_700f59dd4fc76c92062cd4c318b87086406f77aaaba3ae7a8e980c89b6408672",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 56,
+              "line": 383
+            },
+            "start": {
+              "column": 2,
+              "line": 383
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:update:check",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_0e424b17478e55cd27b709fdacf2ad71e33f0959dbdfc9a10e30c8e80f3e9618",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 65,
+              "line": 446
+            },
+            "start": {
+              "column": 2,
+              "line": 446
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_896f37bcf7b83ce1fe19eb49f3d2a801eeae0a0ec90dc567a9c3f3e38d702133",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 65,
+              "line": 446
+            },
+            "start": {
+              "column": 2,
+              "line": 446
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:update:dismiss",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_20b1a0cbdc88c418819fa35e877aa55c22529f074ac98e3104c48f720f7a4d06",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 65,
+              "line": 447
+            },
+            "start": {
+              "column": 2,
+              "line": 447
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_23bcbb3ce9a3b716619deace11881ecea5387be09a6d0543e0421e308da30fc9",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 65,
+              "line": 447
+            },
+            "start": {
+              "column": 2,
+              "line": 447
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:update:run",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_173bd90d692c96e1dc3ee93eb1afa311219f4bed5cc4a49dad58995ff6a88516",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 81,
+              "line": 448
+            },
+            "start": {
+              "column": 2,
+              "line": 448
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_f30b713340b6b90de8890d51335ec9f71e23f620f5c58996ddc6ebf5a38d7476",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 81,
+              "line": 448
+            },
+            "start": {
+              "column": 2,
+              "line": 448
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:voice:install",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_2d567a6ed4ff2cb8b26f2b44e425de223b4f8884b27c294e6ff2ff807cf5ddb9",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 87,
+              "line": 424
+            },
+            "start": {
+              "column": 2,
+              "line": 424
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_a11e4248c8cd954a0ad3f0cc0c6448497a63e91e64e210957675c0d9b3eb3d63",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 87,
+              "line": 424
+            },
+            "start": {
+              "column": 2,
+              "line": 424
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "home:voice:status",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "handle"
+      ],
+      "handlerCount": 2,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 0,
+      "handlers": [
+        {
+          "nodeId": "jag_node_b332d537df0db9b81267c98a678187a4d27e568dfdc6494c09a66318aecfc259",
+          "kind": "ipc-channel",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 423
+            },
+            "start": {
+              "column": 2,
+              "line": 423
+            }
+          }
+        },
+        {
+          "nodeId": "jag_node_fe36ba0bc437268ef0136af3466f8e8472e86599b27c1b6b14ce593232479e5f",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "handle",
+          "source": "src/main-companion.js",
+          "startLine": 335,
+          "endLine": 338,
+          "handlerLocation": {
+            "end": {
+              "column": 3,
+              "line": 338
+            },
+            "start": {
+              "column": 26,
+              "line": 335
+            }
+          },
+          "invocationLocation": {
+            "end": {
+              "column": 60,
+              "line": 423
+            },
+            "start": {
+              "column": 2,
+              "line": 423
+            }
+          }
+        }
+      ],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": []
+    },
+    {
+      "channel": "sender-frame validation candidate",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "unknown"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_74bb4e2f95b70146b98cb4893c31f415ea0003335f6a63b8aee687638d89ca03",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "unknown",
+          "source": "src/main-companion.js",
+          "startLine": 336,
+          "endLine": 336
+        }
+      ]
+    },
+    {
+      "channel": "sender-url validation candidate",
+      "sides": [
+        "main"
+      ],
+      "modes": [
+        "unknown"
+      ],
+      "handlerCount": 0,
+      "invocationCount": 0,
+      "listenerCount": 0,
+      "transmissionCount": 1,
+      "handlers": [],
+      "invocations": [],
+      "listeners": [],
+      "transmissions": [
+        {
+          "nodeId": "jag_node_74bb4e2f95b70146b98cb4893c31f415ea0003335f6a63b8aee687638d89ca03",
+          "kind": "ipc-handler",
+          "side": "main",
+          "mode": "unknown",
+          "source": "src/main-companion.js",
+          "startLine": 336,
+          "endLine": 336
+        }
+      ]
+    }
+  ]
+}

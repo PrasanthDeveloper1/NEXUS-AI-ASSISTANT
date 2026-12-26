@@ -1,0 +1,48 @@
+Run live desktop QA for NEXUS Search v2. Testing and reporting only.
+
+BUILD AND SCOPE
+Launch D:\NEXUS\dist\nexus-search-2\NEXUS.exe through File Explorer. Verify the running executable path in Task Manager. If another build owns the session, stop and report BLOCKED. Do not end an unrelated process. Record date, start time, build path, Hands, Safety checks and Open mic. Hands and Safety checks must be ON for normal tests. Ask the user to enable them if needed. Restore any temporary test switches afterward.
+
+Use only ordinary desktop interaction with Explorer, Notepad, the floating ARC Reactor and NEXUS. Do not code, use scripts, terminals, developer tools, internal APIs, modify project files, rebuild, install, or change the index. Do not send messages or approve an unrelated action. If Hands starts operating another application during a search, press Escape immediately, decline any unexpected approval and record a failure. Stop if you cannot control the desktop safely.
+
+Create a unique QA directory inside C:\Users\p1917\Downloads\NEXUS-Phase-1-4-QA\Search-v2-<date-time>\ with separate evidence and fixtures subfolders. Avoid AppData and %TEMP% because they are excluded from indexing. Enable Explorer file extensions if required and restore the original setting afterward. Use only disposable files in this new fixtures directory. Never open personal results. Crop unrelated personal information from report images. Do not upload evidence.
+
+FIXTURES
+Use a short unique four-digit run number in place of RRRR in every typed command and filename. Record the actual number. Create the following using the desktop UI. Verify the real names and extensions in Explorer.
+
+A\NX-RRRR-RESUME-01.txt containing "FIRST RRRR"
+B\NX-RRRR-RESUME-02.txt containing "SECOND RRRR"
+A\NX-RRRR-PROJECT-01.txt containing "cobalt lantern RRRR"
+A\NX-RRRR-OPEN-01 as a folder
+A\Blue-Lantern-01.txt containing "VOICE FILE RRRR"
+B\Silver-Meadow-02 as a folder
+A\NX-RRRR-LONG- followed by 90 letter x characters and .txt as a single unbroken filename. Keep full paths below 250 characters.
+
+For every typed trial, click the floating ARC Reactor, verify Quick Ask has focus and the complete command is visible before submitting. Do not type a NEXUS command in the IDE, Explorer search box or a browser. Record the FIRST response before retrying. Keep setup misses separate. Use the actual visible buttons, never recorded coordinates. Compare every full path with Explorer before opening. If names collide with another run, choose a new number before starting.
+
+TRIALS
+1. Send "File search status". Record the roots, count, folders visited, elapsed time, inaccessible count, and warnings exactly as displayed. Repeat during testing, after 2 and 5 minutes, then at 10 and 15 minutes if necessary. Record first Indexed with completion time. Recheck after one minute to see if it immediately starts again. Keep the app running. If still progressing at the deadline, report INCONCLUSIVE with the observations. Do not claim continuous indexing from one snapshot.
+
+2. Send "Find NX-RRRR-RESUME". Verify both full paths and File labels, with no automatic opening. Click the visible Open button for result 2 within two minutes. Verify the actual path and marker text corresponding to result 2, regardless of order. Capture the before and after.
+
+3. Send "Find folder NX-RRRR-OPEN-01". Confirm the Folder label and exact path. Click Open and verify Explorer's address bar points to that folder. Send "Find NX-RRRR-LONG" and verify the full name wraps, text can scroll if needed, and buttons remain visible. Report horizontal clipping separately.
+
+4. Create B\NX-RRRR-NEW-01.txt while NEXUS is running. Immediately send "Find NX-RRRR-NEW-01". Do not add "file" or a path. Record creation, submission and first result times. Rename to NX-RRRR-RENAMED-01.txt, search the old name and then "Find NX-RRRR-RENAMED-01". Move that test file into A and search again. Finally move only this disposable file to the Recycle Bin and repeat. Verify the old paths disappear and the new path is correct. If a change is delayed, retry at 5, 15 and 30 seconds when practical. Record the last miss and first hit. Count any routing to Hands, Ctrl+F, a browser, or Send as FAIL even if a reworded retry works. Do not empty the Recycle Bin.
+
+5. Send "Find NX-RRRR-RESUME". Capture the result number for the A file. In an already prepared Notepad window edit that same file and use Ctrl+S to overwrite it with longer text. Do not use Save As. Within 120 seconds of the search click its ORIGINAL numbered Open button once. Expect "That result moved or changed. Search again." No open action should occur. Repeat in a fresh search with a different edit of equal length. Record save and click times. If the card disappears, expires, or the click misses, mark INCONCLUSIVE. A button from a fresh search cannot prove old-button safety.
+
+6. Repeat with the B test file, moving the original out of the way and placing a different disposable file at the original path. Click the original result button before expiry. Verify refusal. Then search again and confirm a fresh result opens the correct replacement. Keep both versions for inspection.
+
+7. Send "Find a document containing cobalt lantern RRRR in Downloads". Verify the intended text file by full path. Capture the coverage note. If Search older appears, click it once and verify a new batch was checked and the remaining count decreased. Next only pages through current matches. If there are too few eligible documents, mark older-batch navigation NOT TESTED. Do not bulk-create files. Never open unrelated matches.
+
+8. Temporarily turn Hands OFF. Search "Find NX-RRRR-RESUME", click one verified fixture button, and confirm "Turn Hands on to open a result." Nothing should open. Restore Hands ON and take a screenshot.
+
+9. Human-assisted push-to-talk. Ask the user to participate. With Open mic temporarily OFF, have the user hold Ctrl+Alt, say "Find Blue Lantern zero one", then release. Repeat with "Find folder Silver Meadow zero two". Capture actual transcription, exact first response, file or folder label and full matched path. If a single verified folder result appears, have the user say "Open result one" using the same keys. Verify Explorer. Keep each voice verdict separate. If human speech is unavailable, mark NOT TESTED. Do not substitute typing, simulated audio or open mic. If transcription is wrong, record it separately from the search outcome. Restore Open mic to its initial setting.
+
+REPORT
+Save NEXUS-Search-v2-Live-QA.txt, a readable PDF copy and numbered PNGs inside the unique QA directory. Use Notepad and Microsoft Print to PDF if available. Check the PDF opens, all pages are readable, and paths are not truncated. Report missing deliverables honestly. Keep the test files and evidence for review.
+
+For each trial and subtrial include:
+ID | exact prompt or transcription | input method | time | expected path/behavior | actual first response and paths | button clicked | verified result | timing | screenshots | verdict and reason.
+
+Use PASS, FAIL, INCONCLUSIVE or NOT TESTED. Record blocked setup as NOT TESTED with the blocker. Keep retries below the first attempt. Include separate totals for typed and voice trials, a list of defects with exact reproduction steps, initial and final switch states, and absolute output paths. Report the state of NEXUS at the end. Leave unrelated apps and files alone. Do not implement any fixes.

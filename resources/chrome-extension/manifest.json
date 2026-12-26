@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "NEXUS Desktop Browser Bridge",
+  "version": "0.2.0",
+  "description": "Connects your open Chrome/Edge session safely to the local NEXUS desktop assistant via chrome.debugger.",
+  "permissions": [
+    "debugger",
+    "tabs",
+    "activeTab",
+    "bookmarks",
+    "history",
+    "alarms",
+    "sessions",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqW6HV7z/aaerxs2XIkPkHk5V1O9TQZ0BUqBcaa9sTSOKz0xEnAYtL8oZipsSNterbpYdfPrlUu5U3eeyj39NmDLV/8QxTNZFqPb/d0lPP4YjvmA4jhsHaEcJcng7QAuoSWC0YNkNF6RlvypYEqqNqY2C6PZnAsjA05P/L/HhC7lZIQavSvvLXeteuIH2QrS7OjqVn6X7Hum+O1u9iDrklqB5+HEQLiJ2YVJfCe5sV3IuSPa4tBe6RUci1nk7//6Gct6hcOQKlJdn17hCY0I0xM+tL2CACjcaGkwxcJawF5GTRsVrZqjq2vpGsU/pucQSaxZY7if6c2fUiSkynI8jlwIDAQAB"
+}

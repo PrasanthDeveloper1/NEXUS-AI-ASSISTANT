@@ -1,0 +1,1103 @@
+{
+  "companion/home/folders.js": {
+    "lineCount": 119,
+    "sizeBytes": 8026,
+    "requires": [
+      "fs",
+      "path",
+      "crypto",
+      "../src/reflex/jev",
+      "pdf-parse",
+      "mammoth"
+    ]
+  },
+  "companion/home/home.js": {
+    "lineCount": 383,
+    "sizeBytes": 42297,
+    "requires": []
+  },
+  "companion/home/map.js": {
+    "lineCount": 243,
+    "sizeBytes": 13653,
+    "requires": []
+  },
+  "companion/home/now.js": {
+    "lineCount": 330,
+    "sizeBytes": 16276,
+    "requires": []
+  },
+  "companion/home/preload.js": {
+    "lineCount": 28,
+    "sizeBytes": 3705,
+    "requires": [
+      "electron"
+    ]
+  },
+  "companion/index.js": {
+    "lineCount": 4780,
+    "sizeBytes": 283230,
+    "requires": [
+      "electron",
+      "path",
+      "fs",
+      "./src/store",
+      "./src/screen",
+      "./src/stt",
+      "./src/llm",
+      "./src/ask-error",
+      "./src/prompts",
+      "./src/profile-context",
+      "./src/context-pack",
+      "./src/wav",
+      "./src/nus-context",
+      "./src/nus-outbox",
+      "./src/win/probe",
+      "./src/reflex",
+      "./src/reflex/focus-guard",
+      "./src/reflex/jev",
+      "./src/reflex/listen",
+      "./src/guide/session",
+      "./src/guide/walkthroughs",
+      "./src/guide/snapshot",
+      "./src/guide/fastpoint",
+      "./src/guide/hedge",
+      "./src/proactive",
+      "./src/guide/voice",
+      "./src/guide/verify",
+      "./src/guide/pointing",
+      "./src/screen",
+      "./src/guide/assignment",
+      "./src/guide/assignment-router",
+      "./src/guide/solve-budget",
+      "./src/guide/assignment-capture",
+      "./src/guide/look-performance",
+      "./src/guide/capture-client",
+      "./src/guide/capture-model",
+      "./src/guide/settle",
+      "./src/memory",
+      "./src/recall/chats",
+      "./src/recall/vault",
+      "./src/recall/recall",
+      "./src/recall/asks",
+      "./src/recall/embed",
+      "./src/recall/watcher",
+      "./src/recall/ingest",
+      "./src/reflex/rules",
+      "./src/page-read",
+      "./src/rewrite",
+      "./src/reminders",
+      "./src/feedback",
+      "./src/hands/agent",
+      "./src/hands/actions",
+      "./src/hands/consent",
+      "./src/tour",
+      "./src/reflex/catalog",
+      "./src/guide/verify",
+      "./src/usage-ledger",
+      "./src/this-week",
+      "./src/voice",
+      "./src/touch-pad",
+      "./src/overlay-mouse",
+      "./src/overlay-area",
+      "./src/voice/lines",
+      "./src/voice/ptt-chord",
+      "./src/guide/solve",
+      "./src/guide/problemgate",
+      "./src/win/ocr",
+      "http",
+      "https",
+      "url",
+      "./renderer/knot-spec.js",
+      "./src/knot-moves",
+      "./src/reflex/router",
+      "./src/guide/assignment-bench",
+      "child_process",
+      "child_process",
+      "os",
+      "./src/tasks/journal",
+      "./src/tasks/supervisor",
+      "./src/tasks/executors/hands",
+      "./src/tasks/surface",
+      "./src/tasks/projects",
+      "./src/tasks/journal",
+      "./src/tasks/supervisor",
+      "./src/tasks/projects",
+      "./src/tasks/projects",
+      "./src/tasks/projects",
+      "./src/tasks/projects",
+      "./src/memory",
+      "./src/memory",
+      "./src/tasks/projects",
+      "./src/tasks/projects",
+      "./src/guide/pointing",
+      "./src/hands/prompt",
+      "../src/stt-local",
+      "./src/guide/reply-stream",
+      "./home/folders",
+      "./src/memory",
+      "./src/memory",
+      "./src/recall/topics"
+    ]
+  },
+  "companion/preload.js": {
+    "lineCount": 68,
+    "sizeBytes": 5596,
+    "requires": [
+      "electron"
+    ]
+  },
+  "companion/renderer/cue-samples.js": {
+    "lineCount": 74,
+    "sizeBytes": 3736,
+    "requires": []
+  },
+  "companion/renderer/cues.js": {
+    "lineCount": 130,
+    "sizeBytes": 6256,
+    "requires": []
+  },
+  "companion/renderer/icons.js": {
+    "lineCount": 41,
+    "sizeBytes": 4471,
+    "requires": []
+  },
+  "companion/renderer/knot-engine.js": {
+    "lineCount": 1398,
+    "sizeBytes": 87189,
+    "requires": []
+  },
+  "companion/renderer/knot-menu.js": {
+    "lineCount": 111,
+    "sizeBytes": 4693,
+    "requires": []
+  },
+  "companion/renderer/knot-spec.js": {
+    "lineCount": 292,
+    "sizeBytes": 20296,
+    "requires": []
+  },
+  "companion/renderer/pcm-processor.js": {
+    "lineCount": 58,
+    "sizeBytes": 2529,
+    "requires": []
+  },
+  "companion/renderer/pill.js": {
+    "lineCount": 106,
+    "sizeBytes": 5155,
+    "requires": [
+      "./task-panel.js"
+    ]
+  },
+  "companion/renderer/quick-options.js": {
+    "lineCount": 36,
+    "sizeBytes": 2224,
+    "requires": []
+  },
+  "companion/renderer/renderer.js": {
+    "lineCount": 3278,
+    "sizeBytes": 179042,
+    "requires": []
+  },
+  "companion/renderer/speakable.js": {
+    "lineCount": 142,
+    "sizeBytes": 7957,
+    "requires": []
+  },
+  "companion/renderer/surface.js": {
+    "lineCount": 115,
+    "sizeBytes": 5843,
+    "requires": []
+  },
+  "companion/renderer/task-panel.js": {
+    "lineCount": 363,
+    "sizeBytes": 17939,
+    "requires": []
+  },
+  "companion/renderer/touch-forward.js": {
+    "lineCount": 64,
+    "sizeBytes": 3050,
+    "requires": []
+  },
+  "companion/renderer/touch-pad.js": {
+    "lineCount": 17,
+    "sizeBytes": 1074,
+    "requires": []
+  },
+  "companion/src/account-link.js": {
+    "lineCount": 90,
+    "sizeBytes": 4713,
+    "requires": []
+  },
+  "companion/src/account-offer.js": {
+    "lineCount": 29,
+    "sizeBytes": 1279,
+    "requires": []
+  },
+  "companion/src/account.js": {
+    "lineCount": 288,
+    "sizeBytes": 14424,
+    "requires": [
+      "http",
+      "crypto"
+    ]
+  },
+  "companion/src/ask-error.js": {
+    "lineCount": 63,
+    "sizeBytes": 4555,
+    "requires": []
+  },
+  "companion/src/channel.js": {
+    "lineCount": 241,
+    "sizeBytes": 11696,
+    "requires": [
+      "crypto",
+      "./updates"
+    ]
+  },
+  "companion/src/context-pack.js": {
+    "lineCount": 155,
+    "sizeBytes": 5437,
+    "requires": [
+      "fs"
+    ]
+  },
+  "companion/src/entitlement.js": {
+    "lineCount": 59,
+    "sizeBytes": 2812,
+    "requires": [
+      "../../src/license",
+      "./account"
+    ]
+  },
+  "companion/src/feedback.js": {
+    "lineCount": 207,
+    "sizeBytes": 10702,
+    "requires": [
+      "fs",
+      "path"
+    ]
+  },
+  "companion/src/get-started.js": {
+    "lineCount": 86,
+    "sizeBytes": 6573,
+    "requires": []
+  },
+  "companion/src/guide/assignment-bench.js": {
+    "lineCount": 67,
+    "sizeBytes": 4320,
+    "requires": [
+      "fs",
+      "path",
+      "./solve-stream",
+      "./solve"
+    ]
+  },
+  "companion/src/guide/assignment-capture.js": {
+    "lineCount": 66,
+    "sizeBytes": 4226,
+    "requires": []
+  },
+  "companion/src/guide/assignment-router.js": {
+    "lineCount": 73,
+    "sizeBytes": 4765,
+    "requires": [
+      "../reflex/jev",
+      "./assignment"
+    ]
+  },
+  "companion/src/guide/assignment-watch.js": {
+    "lineCount": 41,
+    "sizeBytes": 2577,
+    "requires": [
+      "../reflex/jev"
+    ]
+  },
+  "companion/src/guide/assignment.js": {
+    "lineCount": 631,
+    "sizeBytes": 37392,
+    "requires": [
+      "./solve",
+      "./solve-lanes",
+      "./assignment-watch",
+      "./assignment-capture",
+      "../ask-error"
+    ]
+  },
+  "companion/src/guide/capture-client.js": {
+    "lineCount": 52,
+    "sizeBytes": 2892,
+    "requires": [
+      "path",
+      "node:child_process",
+      "./capture-model"
+    ]
+  },
+  "companion/src/guide/capture-model.js": {
+    "lineCount": 84,
+    "sizeBytes": 4432,
+    "requires": [
+      "./assignment-capture"
+    ]
+  },
+  "companion/src/guide/capture-worker.js": {
+    "lineCount": 31,
+    "sizeBytes": 1564,
+    "requires": [
+      "electron",
+      "path",
+      "../screen",
+      "./capture-model",
+      "electron"
+    ]
+  },
+  "companion/src/guide/chooser.js": {
+    "lineCount": 85,
+    "sizeBytes": 4313,
+    "requires": []
+  },
+  "companion/src/guide/fastpoint.js": {
+    "lineCount": 181,
+    "sizeBytes": 10667,
+    "requires": [
+      "../reflex/jev",
+      "./chooser"
+    ]
+  },
+  "companion/src/guide/hedge.js": {
+    "lineCount": 82,
+    "sizeBytes": 4063,
+    "requires": []
+  },
+  "companion/src/guide/look-performance.js": {
+    "lineCount": 20,
+    "sizeBytes": 797,
+    "requires": [
+      "node:perf_hooks"
+    ]
+  },
+  "companion/src/guide/pointing.js": {
+    "lineCount": 170,
+    "sizeBytes": 11131,
+    "requires": [
+      "./reply-stream"
+    ]
+  },
+  "companion/src/guide/problemgate.js": {
+    "lineCount": 79,
+    "sizeBytes": 4684,
+    "requires": [
+      "../reflex/jev"
+    ]
+  },
+  "companion/src/guide/region.js": {
+    "lineCount": 38,
+    "sizeBytes": 2231,
+    "requires": []
+  },
+  "companion/src/guide/reply-stream.js": {
+    "lineCount": 206,
+    "sizeBytes": 8754,
+    "requires": []
+  },
+  "companion/src/guide/sensitive.js": {
+    "lineCount": 33,
+    "sizeBytes": 1707,
+    "requires": []
+  },
+  "companion/src/guide/session.js": {
+    "lineCount": 780,
+    "sizeBytes": 45254,
+    "requires": [
+      "./pointing",
+      "./verify",
+      "./fastpoint",
+      "./settle",
+      "./reply-stream",
+      "./chooser",
+      "./sensitive",
+      "./region",
+      "../ask-error"
+    ]
+  },
+  "companion/src/guide/settle.js": {
+    "lineCount": 125,
+    "sizeBytes": 6502,
+    "requires": []
+  },
+  "companion/src/guide/snapshot.js": {
+    "lineCount": 93,
+    "sizeBytes": 4247,
+    "requires": []
+  },
+  "companion/src/guide/solve-budget.js": {
+    "lineCount": 47,
+    "sizeBytes": 2635,
+    "requires": [
+      "fs",
+      "path"
+    ]
+  },
+  "companion/src/guide/solve-lanes.js": {
+    "lineCount": 109,
+    "sizeBytes": 6403,
+    "requires": [
+      "./solve-stream",
+      "./solve",
+      "./hedge",
+      "../reflex/jev"
+    ]
+  },
+  "companion/src/guide/solve-stream.js": {
+    "lineCount": 62,
+    "sizeBytes": 2897,
+    "requires": []
+  },
+  "companion/src/guide/solve.js": {
+    "lineCount": 139,
+    "sizeBytes": 7611,
+    "requires": [
+      "./pointing",
+      "./verify"
+    ]
+  },
+  "companion/src/guide/verify.js": {
+    "lineCount": 141,
+    "sizeBytes": 6461,
+    "requires": [
+      "./settle"
+    ]
+  },
+  "companion/src/guide/voice.js": {
+    "lineCount": 27,
+    "sizeBytes": 1445,
+    "requires": []
+  },
+  "companion/src/guide/walkthroughs.js": {
+    "lineCount": 138,
+    "sizeBytes": 6286,
+    "requires": [
+      "fs",
+      "path",
+      "./verify"
+    ]
+  },
+  "companion/src/hands/actions.js": {
+    "lineCount": 452,
+    "sizeBytes": 32022,
+    "requires": [
+      "path",
+      "../guide/chooser",
+      "../guide/sensitive",
+      "child_process"
+    ]
+  },
+  "companion/src/hands/agent.js": {
+    "lineCount": 323,
+    "sizeBytes": 21301,
+    "requires": [
+      "./prompt",
+      "./reply",
+      "../guide/settle",
+      "../ask-error"
+    ]
+  },
+  "companion/src/hands/consent.js": {
+    "lineCount": 118,
+    "sizeBytes": 7614,
+    "requires": []
+  },
+  "companion/src/hands/prompt.js": {
+    "lineCount": 75,
+    "sizeBytes": 11282,
+    "requires": [
+      "../guide/pointing"
+    ]
+  },
+  "companion/src/hands/reply.js": {
+    "lineCount": 116,
+    "sizeBytes": 5090,
+    "requires": []
+  },
+  "companion/src/knot-moves.js": {
+    "lineCount": 95,
+    "sizeBytes": 5415,
+    "requires": []
+  },
+  "companion/src/llm.js": {
+    "lineCount": 225,
+    "sizeBytes": 12696,
+    "requires": [
+      "openai",
+      "@anthropic-ai/sdk",
+      "@google/genai",
+      "@google/genai"
+    ]
+  },
+  "companion/src/memory.js": {
+    "lineCount": 304,
+    "sizeBytes": 17690,
+    "requires": [
+      "fs",
+      "path",
+      "crypto"
+    ]
+  },
+  "companion/src/nus-context.js": {
+    "lineCount": 49,
+    "sizeBytes": 2838,
+    "requires": [
+      "fs"
+    ]
+  },
+  "companion/src/nus-outbox.js": {
+    "lineCount": 44,
+    "sizeBytes": 1644,
+    "requires": [
+      "fs",
+      "path"
+    ]
+  },
+  "companion/src/one-click.js": {
+    "lineCount": 120,
+    "sizeBytes": 5161,
+    "requires": [
+      "fs",
+      "path",
+      "crypto",
+      "stream/promises",
+      "stream"
+    ]
+  },
+  "companion/src/overlay-area.js": {
+    "lineCount": 13,
+    "sizeBytes": 638,
+    "requires": []
+  },
+  "companion/src/overlay-mouse.js": {
+    "lineCount": 77,
+    "sizeBytes": 3252,
+    "requires": []
+  },
+  "companion/src/page-read.js": {
+    "lineCount": 71,
+    "sizeBytes": 3817,
+    "requires": []
+  },
+  "companion/src/proactive.js": {
+    "lineCount": 119,
+    "sizeBytes": 5351,
+    "requires": []
+  },
+  "companion/src/profile-context.js": {
+    "lineCount": 27,
+    "sizeBytes": 1436,
+    "requires": []
+  },
+  "companion/src/prompts.js": {
+    "lineCount": 239,
+    "sizeBytes": 10293,
+    "requires": []
+  },
+  "companion/src/recall/asks.js": {
+    "lineCount": 95,
+    "sizeBytes": 6170,
+    "requires": []
+  },
+  "companion/src/recall/bm25.js": {
+    "lineCount": 149,
+    "sizeBytes": 7335,
+    "requires": []
+  },
+  "companion/src/recall/brief.js": {
+    "lineCount": 110,
+    "sizeBytes": 5994,
+    "requires": [
+      "fs",
+      "path"
+    ]
+  },
+  "companion/src/recall/chats.js": {
+    "lineCount": 466,
+    "sizeBytes": 23798,
+    "requires": [
+      "fs",
+      "path",
+      "./bm25",
+      "./vault",
+      "./embed",
+      "crypto"
+    ]
+  },
+  "companion/src/recall/embed.js": {
+    "lineCount": 146,
+    "sizeBytes": 6557,
+    "requires": [
+      "fs",
+      "path",
+      "onnxruntime-node"
+    ]
+  },
+  "companion/src/recall/ingest.js": {
+    "lineCount": 150,
+    "sizeBytes": 8961,
+    "requires": [
+      "path",
+      "./zip",
+      "./chats"
+    ]
+  },
+  "companion/src/recall/recall.js": {
+    "lineCount": 158,
+    "sizeBytes": 9643,
+    "requires": [
+      "./asks",
+      "./brief",
+      "./chats"
+    ]
+  },
+  "companion/src/recall/topics.js": {
+    "lineCount": 152,
+    "sizeBytes": 7555,
+    "requires": [
+      "./bm25"
+    ]
+  },
+  "companion/src/recall/vault.js": {
+    "lineCount": 201,
+    "sizeBytes": 9834,
+    "requires": [
+      "fs",
+      "path",
+      "./bm25"
+    ]
+  },
+  "companion/src/recall/watcher.js": {
+    "lineCount": 86,
+    "sizeBytes": 4604,
+    "requires": [
+      "fs",
+      "path"
+    ]
+  },
+  "companion/src/recall/zip.js": {
+    "lineCount": 86,
+    "sizeBytes": 4198,
+    "requires": [
+      "fs",
+      "zlib"
+    ]
+  },
+  "companion/src/reflex/catalog.js": {
+    "lineCount": 80,
+    "sizeBytes": 3644,
+    "requires": []
+  },
+  "companion/src/reflex/executor.js": {
+    "lineCount": 186,
+    "sizeBytes": 8950,
+    "requires": [
+      "child_process",
+      "fs",
+      "path",
+      "../memory"
+    ]
+  },
+  "companion/src/reflex/focus-guard.js": {
+    "lineCount": 402,
+    "sizeBytes": 20510,
+    "requires": [
+      "./executor"
+    ]
+  },
+  "companion/src/reflex/index.js": {
+    "lineCount": 416,
+    "sizeBytes": 22743,
+    "requires": [
+      "fs",
+      "path",
+      "./jev",
+      "./rules",
+      "./router",
+      "./catalog",
+      "./executor",
+      "./routines",
+      "../guide/assignment-watch"
+    ]
+  },
+  "companion/src/reflex/jev.js": {
+    "lineCount": 64,
+    "sizeBytes": 2949,
+    "requires": []
+  },
+  "companion/src/reflex/listen.js": {
+    "lineCount": 317,
+    "sizeBytes": 16523,
+    "requires": [
+      "fs",
+      "os",
+      "path",
+      "child_process",
+      "../wav",
+      "../../../src/whisper-server"
+    ]
+  },
+  "companion/src/reflex/router.js": {
+    "lineCount": 302,
+    "sizeBytes": 18767,
+    "requires": [
+      "./jev",
+      "./soundslike",
+      "./focus-guard"
+    ]
+  },
+  "companion/src/reflex/routines.js": {
+    "lineCount": 52,
+    "sizeBytes": 2240,
+    "requires": [
+      "fs"
+    ]
+  },
+  "companion/src/reflex/rules.js": {
+    "lineCount": 413,
+    "sizeBytes": 31719,
+    "requires": [
+      "./soundslike"
+    ]
+  },
+  "companion/src/reflex/soundslike.js": {
+    "lineCount": 69,
+    "sizeBytes": 3376,
+    "requires": []
+  },
+  "companion/src/reminders.js": {
+    "lineCount": 271,
+    "sizeBytes": 14715,
+    "requires": [
+      "fs",
+      "path"
+    ]
+  },
+  "companion/src/rewrite.js": {
+    "lineCount": 109,
+    "sizeBytes": 6333,
+    "requires": []
+  },
+  "companion/src/screen.js": {
+    "lineCount": 64,
+    "sizeBytes": 3339,
+    "requires": [
+      "electron",
+      "electron"
+    ]
+  },
+  "companion/src/settings-sync.js": {
+    "lineCount": 136,
+    "sizeBytes": 6767,
+    "requires": []
+  },
+  "companion/src/stats.js": {
+    "lineCount": 328,
+    "sizeBytes": 18320,
+    "requires": [
+      "fs",
+      "path",
+      "crypto"
+    ]
+  },
+  "companion/src/store.js": {
+    "lineCount": 318,
+    "sizeBytes": 14808,
+    "requires": [
+      "fs",
+      "path",
+      "electron"
+    ]
+  },
+  "companion/src/stt.js": {
+    "lineCount": 70,
+    "sizeBytes": 3075,
+    "requires": [
+      "./wav",
+      "openai",
+      "openai/uploads",
+      "@google/genai",
+      "../../src/stt-local"
+    ]
+  },
+  "companion/src/tasks/executors/hands.js": {
+    "lineCount": 230,
+    "sizeBytes": 13913,
+    "requires": [
+      "../../hands/agent",
+      "../projects"
+    ]
+  },
+  "companion/src/tasks/journal.js": {
+    "lineCount": 254,
+    "sizeBytes": 11355,
+    "requires": [
+      "fs",
+      "path",
+      "crypto"
+    ]
+  },
+  "companion/src/tasks/projects.js": {
+    "lineCount": 380,
+    "sizeBytes": 22689,
+    "requires": [
+      "fs",
+      "path",
+      "crypto",
+      "./journal"
+    ]
+  },
+  "companion/src/tasks/supervisor.js": {
+    "lineCount": 449,
+    "sizeBytes": 23843,
+    "requires": [
+      "fs",
+      "path",
+      "./journal"
+    ]
+  },
+  "companion/src/tasks/surface.js": {
+    "lineCount": 109,
+    "sizeBytes": 5602,
+    "requires": []
+  },
+  "companion/src/this-week.js": {
+    "lineCount": 120,
+    "sizeBytes": 6037,
+    "requires": [
+      "fs",
+      "path",
+      "./nus-context"
+    ]
+  },
+  "companion/src/touch-pad.js": {
+    "lineCount": 109,
+    "sizeBytes": 5670,
+    "requires": []
+  },
+  "companion/src/tour.js": {
+    "lineCount": 196,
+    "sizeBytes": 17600,
+    "requires": [
+      "./get-started"
+    ]
+  },
+  "companion/src/updates.js": {
+    "lineCount": 79,
+    "sizeBytes": 4267,
+    "requires": []
+  },
+  "companion/src/usage-ledger.js": {
+    "lineCount": 170,
+    "sizeBytes": 8989,
+    "requires": [
+      "fs",
+      "path"
+    ]
+  },
+  "companion/src/voice/engine-worker.js": {
+    "lineCount": 57,
+    "sizeBytes": 3044,
+    "requires": [
+      "path",
+      "fs",
+      "sherpa-onnx-node"
+    ]
+  },
+  "companion/src/voice/index.js": {
+    "lineCount": 183,
+    "sizeBytes": 10495,
+    "requires": [
+      "fs",
+      "path",
+      "crypto",
+      "https",
+      "child_process"
+    ]
+  },
+  "companion/src/voice/lines.js": {
+    "lineCount": 187,
+    "sizeBytes": 10296,
+    "requires": [
+      "fs",
+      "path",
+      "crypto",
+      "../wav"
+    ]
+  },
+  "companion/src/voice/ptt-chord.js": {
+    "lineCount": 66,
+    "sizeBytes": 3151,
+    "requires": []
+  },
+  "companion/src/wav.js": {
+    "lineCount": 34,
+    "sizeBytes": 1099,
+    "requires": []
+  },
+  "companion/src/win/examguard.js": {
+    "lineCount": 48,
+    "sizeBytes": 1869,
+    "requires": [
+      "child_process"
+    ]
+  },
+  "companion/src/win/ocr.js": {
+    "lineCount": 47,
+    "sizeBytes": 2177,
+    "requires": [
+      "child_process",
+      "fs",
+      "path"
+    ]
+  },
+  "companion/src/win/probe.js": {
+    "lineCount": 231,
+    "sizeBytes": 9301,
+    "requires": [
+      "path",
+      "fs",
+      "events",
+      "child_process"
+    ]
+  },
+  "companion/touch-pad-preload.js": {
+    "lineCount": 7,
+    "sizeBytes": 266,
+    "requires": [
+      "electron"
+    ]
+  },
+  "src/ai.js": {
+    "lineCount": 508,
+    "sizeBytes": 24614,
+    "requires": [
+      "child_process",
+      "fs",
+      "os",
+      "path",
+      "electron",
+      "./secrets",
+      "./claude-pool"
+    ]
+  },
+  "src/claude-pool.js": {
+    "lineCount": 247,
+    "sizeBytes": 12908,
+    "requires": [
+      "fs",
+      "os",
+      "path",
+      "crypto",
+      "child_process"
+    ]
+  },
+  "src/crash.js": {
+    "lineCount": 63,
+    "sizeBytes": 2615,
+    "requires": [
+      "fs",
+      "path"
+    ]
+  },
+  "src/db.js": {
+    "lineCount": 624,
+    "sizeBytes": 27760,
+    "requires": [
+      "sql.js",
+      "path",
+      "fs",
+      "crypto"
+    ]
+  },
+  "src/license.js": {
+    "lineCount": 161,
+    "sizeBytes": 5910,
+    "requires": []
+  },
+  "src/main-companion.js": {
+    "lineCount": 608,
+    "sizeBytes": 45544,
+    "requires": [
+      "electron",
+      "child_process",
+      "path",
+      "fs",
+      "url",
+      "../package.json",
+      "./crash",
+      "./quit-guard",
+      "../companion",
+      "../companion/src/store",
+      "./ai",
+      "./secrets",
+      "./stt-local",
+      "./db",
+      "../companion/src/llm",
+      "../companion/src/reflex/routines",
+      "../companion/src/reflex/router",
+      "../companion/src/reflex/focus-guard",
+      "../companion/home/folders",
+      "../companion/src/guide/solve-budget",
+      "../companion/src/win/examguard",
+      "../companion/src/stats",
+      "../companion/src/feedback",
+      "../companion/src/account",
+      "../companion/src/account-link",
+      "../companion/src/settings-sync",
+      "../companion/src/entitlement",
+      "../companion/src/account-offer",
+      "../companion/src/updates",
+      "../companion/src/channel",
+      "../companion/src/one-click",
+      "../companion/src/get-started",
+      "../companion/src/tour",
+      "../electron-builder.companion.config",
+      "../package.json",
+      "../companion/src/reflex/jev"
+    ]
+  },
+  "src/quit-guard.js": {
+    "lineCount": 41,
+    "sizeBytes": 918,
+    "requires": []
+  },
+  "src/secrets.js": {
+    "lineCount": 53,
+    "sizeBytes": 1558,
+    "requires": [
+      "electron",
+      "fs",
+      "path"
+    ]
+  },
+  "src/stt-local.js": {
+    "lineCount": 178,
+    "sizeBytes": 7083,
+    "requires": [
+      "fs",
+      "os",
+      "path",
+      "child_process",
+      "../companion/src/wav",
+      "./whisper-server"
+    ]
+  },
+  "src/whisper-server.js": {
+    "lineCount": 211,
+    "sizeBytes": 11506,
+    "requires": [
+      "fs",
+      "os",
+      "net",
+      "http",
+      "path",
+      "crypto",
+      "child_process"
+    ]
+  }
+}

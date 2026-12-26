@@ -1,0 +1,1719 @@
+{
+  "application": {
+    "name": "NEXUS",
+    "version": "0.1.15",
+    "author": "Prasanth",
+    "license": "MIT",
+    "runtime": "Electron 43.4.0 (Chromium 150.0.7871.224, Node 24.18.1)"
+  },
+  "ipcChannelsCount": 85,
+  "ipcChannels": [
+    {
+      "channel": "assignment:paint",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "assignment:takeover",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "capture:limit",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "capture:policy",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "capture:state",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:ai:ready",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:ask",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:assignment:bench",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:assignment:painted",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:capture:state",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:capture:toggle",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:deep:query",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:desktop:tour",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:file:ask",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:guide:ask",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:guide:dismiss",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:guide:keep",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:guide:skip",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:guide:warm",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:keys:release",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:knot:at",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:knot:corner:set",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:knot:pos:set",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:log",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:mic:pcm",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:mouse:ignore",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:mouse:note",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:nus-context:status",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:open-pane",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:pack:status",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:ptt:pcm",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:settings:get",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:settings:open",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:settings:set",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:shortcut:assist:set",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:spar:reset",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:strand:arrived",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:system:pcm",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:touchpad:event",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/touch-pad-preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:touchpad:focus",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:touchpad:rects",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:touchpad:seen",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "companion:voice:say",
+      "handlers": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "companion:voice:stop",
+      "handlers": [],
+      "listeners": [
+        {
+          "file": "companion/index.js"
+        }
+      ],
+      "invokers": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "emitters": []
+    },
+    {
+      "channel": "cursor:away",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "cursor:probe",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "daily:line",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "focus:guard",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "guide:bubble",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "guide:circle",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "guide:done",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "guide:hint",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "guide:retract",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "guide:say",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "guide:state",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "guide:target",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "hands:state",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "home:",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [
+        {
+          "file": "companion/home/preload.js"
+        }
+      ],
+      "senders": [],
+      "emitters": []
+    },
+    {
+      "channel": "knot:backdrop",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "knot:corner",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "knot:island",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "knot:move",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "knot:pos",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "knot:set",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "knot:size",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "llm:busy",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "llm:done",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "llm:error",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "llm:start",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "llm:token",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "mouse:forced",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "ptt:state",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "quick:open",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "settings:changed",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "spar:state",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "status",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "tasks:event",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "tasks:windows",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "touchpad:event",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "tour:card",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "tour:end",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "tour:update",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "transcript",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "voice:hush",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    },
+    {
+      "channel": "voice:state",
+      "handlers": [],
+      "listeners": [],
+      "invokers": [],
+      "senders": [],
+      "emitters": [
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        },
+        {
+          "file": "companion/index.js"
+        }
+      ]
+    }
+  ],
+  "sidecars": [
+    {
+      "name": "probe.ps1",
+      "path": "companion/src/win/probe.ps1",
+      "wrapper": "companion/src/win/probe.js",
+      "role": "UI Automation Element Tree Inspection",
+      "security": "Skips Password and sensitive fields. Read-only.",
+      "protocol": "JSON lines over stdin/stdout"
+    },
+    {
+      "name": "hands.ps1",
+      "path": "resources/win/hands.ps1",
+      "wrapper": "companion/src/hands/actions.js",
+      "role": "Synthetic Mouse/Keyboard Execution (SendInput API)",
+      "security": "Cancels if target control is IsPassword. Failsafe on gesture.",
+      "protocol": "JSON lines over stdin/stdout"
+    },
+    {
+      "name": "ocr.ps1",
+      "path": "companion/src/win/ocr.ps1",
+      "wrapper": "companion/src/win/ocr.js",
+      "role": "Windows.Media.Ocr Native Text Recognition",
+      "security": "Local on-device OCR using native WinRT WinML OCR.",
+      "protocol": "Bitmap file input -> JSON output"
+    }
+  ],
+  "modelsAndAPIs": [
+    {
+      "provider": "whisper.cpp (Local)",
+      "binary": "resources/whisper-server.exe",
+      "model": "ggml-base.en-q5_1.bin",
+      "port": "127.0.0.1 (Dynamic ephemeral port)",
+      "path": "/p{token}/inference",
+      "purpose": "Local Offline Speech-to-Text with sub-200ms latency"
+    },
+    {
+      "provider": "sherpa-onnx (Local)",
+      "model": "all-MiniLM-L6-v2 ONNX",
+      "purpose": "Local 384-dimensional vector embeddings for Recall / semantic search"
+    },
+    {
+      "provider": "TypeSafe Jev (Cloud)",
+      "endpoint": "https://api.typesafe.ai/v1",
+      "purpose": "Default remote AI reasoning model (Jev 3.5 / Fast)"
+    },
+    {
+      "provider": "Google Gemini (Cloud)",
+      "endpoint": "https://generativelanguage.googleapis.com",
+      "purpose": "Multimodal vision + speech fallback (gemini-2.0-flash, gemini-1.5-flash)"
+    },
+    {
+      "provider": "Anthropic Claude (Cloud)",
+      "endpoint": "https://api.anthropic.com/v1",
+      "purpose": "Reasoning and guide walkthrough generation (claude-3-5-sonnet)"
+    },
+    {
+      "provider": "OpenAI (Cloud)",
+      "endpoint": "https://api.openai.com/v1",
+      "purpose": "GPT-4o reasoning & Whisper STT cloud fallback"
+    }
+  ]
+}

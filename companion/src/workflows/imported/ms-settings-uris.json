@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "source": "Windows 11 ms-settings URI Registry",
+  "count": 46,
+  "uris": [
+    {
+      "id": "settings_home",
+      "uri": "ms-settings:",
+      "category": "general",
+      "aliases": [
+        "windows settings",
+        "open settings",
+        "settings"
+      ]
+    },
+    {
+      "id": "display",
+      "uri": "ms-settings:display",
+      "category": "display",
+      "aliases": [
+        "display settings",
+        "screen resolution",
+        "display scaling"
+      ]
+    },
+    {
+      "id": "nightlight",
+      "uri": "ms-settings:nightlight",
+      "category": "display",
+      "aliases": [
+        "night light settings",
+        "blue light settings"
+      ]
+    },
+    {
+      "id": "hdr",
+      "uri": "ms-settings:display-advancedgraphics",
+      "category": "display",
+      "aliases": [
+        "hdr settings",
+        "graphics settings"
+      ]
+    },
+    {
+      "id": "sound",
+      "uri": "ms-settings:sound",
+      "category": "audio",
+      "aliases": [
+        "sound settings",
+        "audio settings"
+      ]
+    },
+    {
+      "id": "volume_mixer",
+      "uri": "ms-settings:apps-volume",
+      "category": "audio",
+      "aliases": [
+        "volume mixer",
+        "app volume preferences"
+      ]
+    },
+    {
+      "id": "notifications",
+      "uri": "ms-settings:notifications",
+      "category": "notifications",
+      "aliases": [
+        "notification settings",
+        "notifications",
+        "do not disturb settings"
+      ]
+    },
+    {
+      "id": "focus_assist",
+      "uri": "ms-settings:quiethours",
+      "category": "notifications",
+      "aliases": [
+        "focus assist",
+        "quiet hours"
+      ]
+    },
+    {
+      "id": "power_sleep",
+      "uri": "ms-settings:powersleep",
+      "category": "power",
+      "aliases": [
+        "power and sleep",
+        "sleep timeout",
+        "screen timeout"
+      ]
+    },
+    {
+      "id": "battery",
+      "uri": "ms-settings:batterysaver",
+      "category": "power",
+      "aliases": [
+        "battery settings",
+        "battery saver"
+      ]
+    },
+    {
+      "id": "storage",
+      "uri": "ms-settings:storagesense",
+      "category": "system",
+      "aliases": [
+        "storage settings",
+        "disk storage",
+        "storage sense"
+      ]
+    },
+    {
+      "id": "multitasking",
+      "uri": "ms-settings:multitasking",
+      "category": "system",
+      "aliases": [
+        "multitasking settings",
+        "snap windows settings"
+      ]
+    },
+    {
+      "id": "clipboard",
+      "uri": "ms-settings:clipboard",
+      "category": "system",
+      "aliases": [
+        "clipboard settings"
+      ]
+    },
+    {
+      "id": "about",
+      "uri": "ms-settings:about",
+      "category": "system",
+      "aliases": [
+        "about pc",
+        "system specs",
+        "windows version"
+      ]
+    },
+    {
+      "id": "bluetooth",
+      "uri": "ms-settings:bluetooth",
+      "category": "devices",
+      "aliases": [
+        "bluetooth settings",
+        "bluetooth devices",
+        "pair bluetooth"
+      ]
+    },
+    {
+      "id": "printers",
+      "uri": "ms-settings:printers",
+      "category": "devices",
+      "aliases": [
+        "printers and scanners",
+        "printer settings",
+        "add printer"
+      ]
+    },
+    {
+      "id": "mouse",
+      "uri": "ms-settings:mousetouchpad",
+      "category": "devices",
+      "aliases": [
+        "mouse settings"
+      ]
+    },
+    {
+      "id": "touchpad",
+      "uri": "ms-settings:devices-touchpad",
+      "category": "devices",
+      "aliases": [
+        "touchpad settings"
+      ]
+    },
+    {
+      "id": "usb",
+      "uri": "ms-settings:usb",
+      "category": "devices",
+      "aliases": [
+        "usb settings"
+      ]
+    },
+    {
+      "id": "wifi",
+      "uri": "ms-settings:network-wifi",
+      "category": "network",
+      "aliases": [
+        "wifi settings",
+        "wi-fi settings",
+        "wireless networks"
+      ]
+    },
+    {
+      "id": "ethernet",
+      "uri": "ms-settings:network-ethernet",
+      "category": "network",
+      "aliases": [
+        "ethernet settings",
+        "wired network"
+      ]
+    },
+    {
+      "id": "airplane",
+      "uri": "ms-settings:network-airplanemode",
+      "category": "network",
+      "aliases": [
+        "airplane mode",
+        "flight mode"
+      ]
+    },
+    {
+      "id": "vpn",
+      "uri": "ms-settings:network-vpn",
+      "category": "network",
+      "aliases": [
+        "vpn settings"
+      ]
+    },
+    {
+      "id": "hotspot",
+      "uri": "ms-settings:network-mobilehotspot",
+      "category": "network",
+      "aliases": [
+        "mobile hotspot",
+        "wifi hotspot"
+      ]
+    },
+    {
+      "id": "proxy",
+      "uri": "ms-settings:network-proxy",
+      "category": "network",
+      "aliases": [
+        "proxy settings"
+      ]
+    },
+    {
+      "id": "personalization",
+      "uri": "ms-settings:personalization",
+      "category": "personalization",
+      "aliases": [
+        "personalization settings"
+      ]
+    },
+    {
+      "id": "background",
+      "uri": "ms-settings:personalization-background",
+      "category": "personalization",
+      "aliases": [
+        "desktop wallpaper",
+        "background settings",
+        "wallpaper"
+      ]
+    },
+    {
+      "id": "colors",
+      "uri": "ms-settings:colors",
+      "category": "personalization",
+      "aliases": [
+        "accent color",
+        "theme colors",
+        "windows colors"
+      ]
+    },
+    {
+      "id": "lockscreen",
+      "uri": "ms-settings:lockscreen",
+      "category": "personalization",
+      "aliases": [
+        "lock screen wallpaper",
+        "lock screen settings"
+      ]
+    },
+    {
+      "id": "themes",
+      "uri": "ms-settings:themes",
+      "category": "personalization",
+      "aliases": [
+        "windows themes"
+      ]
+    },
+    {
+      "id": "taskbar",
+      "uri": "ms-settings:taskbar",
+      "category": "personalization",
+      "aliases": [
+        "taskbar settings"
+      ]
+    },
+    {
+      "id": "installed_apps",
+      "uri": "ms-settings:appsfeatures",
+      "category": "apps",
+      "aliases": [
+        "installed apps",
+        "apps and features",
+        "uninstall apps"
+      ]
+    },
+    {
+      "id": "default_apps",
+      "uri": "ms-settings:defaultapps",
+      "category": "apps",
+      "aliases": [
+        "default apps",
+        "default browser",
+        "file associations"
+      ]
+    },
+    {
+      "id": "startup_apps",
+      "uri": "ms-settings:startupapps",
+      "category": "apps",
+      "aliases": [
+        "startup applications",
+        "startup apps"
+      ]
+    },
+    {
+      "id": "accounts",
+      "uri": "ms-settings:yourinfo",
+      "category": "accounts",
+      "aliases": [
+        "account settings",
+        "user account"
+      ]
+    },
+    {
+      "id": "signin_options",
+      "uri": "ms-settings:signinoptions",
+      "category": "accounts",
+      "aliases": [
+        "sign in options",
+        "windows hello",
+        "pin settings"
+      ]
+    },
+    {
+      "id": "date_time",
+      "uri": "ms-settings:dateandtime",
+      "category": "time",
+      "aliases": [
+        "date and time settings",
+        "time zone",
+        "clock settings"
+      ]
+    },
+    {
+      "id": "region_language",
+      "uri": "ms-settings:regionlanguage",
+      "category": "time",
+      "aliases": [
+        "language and region",
+        "keyboard layout",
+        "input language"
+      ]
+    },
+    {
+      "id": "ease_access",
+      "uri": "ms-settings:easeofaccess",
+      "category": "accessibility",
+      "aliases": [
+        "accessibility settings",
+        "ease of access"
+      ]
+    },
+    {
+      "id": "magnifier",
+      "uri": "ms-settings:easeofaccess-magnifier",
+      "category": "accessibility",
+      "aliases": [
+        "magnifier settings"
+      ]
+    },
+    {
+      "id": "narrator",
+      "uri": "ms-settings:easeofaccess-narrator",
+      "category": "accessibility",
+      "aliases": [
+        "narrator settings"
+      ]
+    },
+    {
+      "id": "high_contrast",
+      "uri": "ms-settings:easeofaccess-highcontrast",
+      "category": "accessibility",
+      "aliases": [
+        "high contrast mode",
+        "contrast themes"
+      ]
+    },
+    {
+      "id": "captions",
+      "uri": "ms-settings:easeofaccess-closedcaptioning",
+      "category": "accessibility",
+      "aliases": [
+        "live captions",
+        "closed captions"
+      ]
+    },
+    {
+      "id": "windows_update",
+      "uri": "ms-settings:windowsupdate",
+      "category": "update",
+      "aliases": [
+        "windows update",
+        "check for updates"
+      ]
+    },
+    {
+      "id": "defender_security",
+      "uri": "ms-settings:windowsdefender",
+      "category": "security",
+      "aliases": [
+        "windows security",
+        "defender settings"
+      ]
+    },
+    {
+      "id": "recovery",
+      "uri": "ms-settings:recovery",
+      "category": "update",
+      "aliases": [
+        "recovery settings",
+        "reset pc"
+      ]
+    }
+  ]
+}

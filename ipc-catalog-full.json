@@ -1,0 +1,1330 @@
+[
+  {
+    "channel": "assignment:paint",
+    "direction": "Main -> Renderer",
+    "signature": "{ problem: string, steps: string[], answer: string, step: number, total: number }",
+    "description": "Renders assignment step-by-step solution HUD over document",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:2701"
+  },
+  {
+    "channel": "assignment:takeover",
+    "direction": "Main -> Renderer",
+    "signature": "{ reason: string }",
+    "description": "Notifies HUD that student interaction or manual takeover was requested",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:2840"
+  },
+  {
+    "channel": "assignment:voice",
+    "direction": "Main -> Renderer",
+    "signature": "{ text: string }",
+    "description": "Transcribes assignment problem statement from spoken dictation",
+    "handler": "companion/index.js",
+    "invoker": "companion/src/guide/assignment.js:108"
+  },
+  {
+    "channel": "capture:limit",
+    "direction": "Main -> Renderer",
+    "signature": "{ payload: any }",
+    "description": "Manages or coordinates limit channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:532"
+  },
+  {
+    "channel": "capture:policy",
+    "direction": "Main -> Renderer",
+    "signature": "{ allowCapture: boolean, reason?: string }",
+    "description": "Updates capture exclusion state based on sensitive window focus",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:335, companion/index.js:397"
+  },
+  {
+    "channel": "capture:state",
+    "direction": "Main -> Renderer",
+    "signature": "{ payload: any }",
+    "description": "Manages or coordinates state channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:579"
+  },
+  {
+    "channel": "companion:ai:ready",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean, message?: string }",
+    "description": "Checks if primary LLM provider or local Claude CLI is ready",
+    "handler": "companion/index.js:1341",
+    "invoker": "companion/preload.js:20"
+  },
+  {
+    "channel": "companion:ask",
+    "direction": "Renderer -> Main",
+    "signature": "(payload: { text: string, mode?: string, source?: string }) -> void",
+    "description": "Submits user query to Copilot/Guide orchestrator",
+    "handler": "companion/index.js:1367",
+    "invoker": "companion/preload.js:16, companion/preload.js:16"
+  },
+  {
+    "channel": "companion:assignment:bench",
+    "direction": "Renderer -> Main",
+    "signature": "() -> BenchMetrics",
+    "description": "Queries performance and verification statistics for assignment solver",
+    "handler": "companion/index.js:1554",
+    "invoker": "companion/preload.js:60"
+  },
+  {
+    "channel": "companion:assignment:painted",
+    "direction": "Renderer -> Main",
+    "signature": "(metrics: PaintMetrics) -> void",
+    "description": "Renderer acknowledgment that solution steps were drawn on HUD",
+    "handler": "companion/index.js:1526",
+    "invoker": "companion/preload.js:59, companion/preload.js:59"
+  },
+  {
+    "channel": "companion:capture:state",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { active: boolean }",
+    "description": "Queries active state of desktop screenshot worker",
+    "handler": "companion/index.js:1334",
+    "invoker": "companion/preload.js:18"
+  },
+  {
+    "channel": "companion:capture:toggle",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { active: boolean }",
+    "description": "Enables or disables screen capture and UIA element scanning",
+    "handler": "companion/index.js:1333",
+    "invoker": "companion/preload.js:17"
+  },
+  {
+    "channel": "companion:deep:query",
+    "direction": "Renderer -> Main",
+    "signature": "(query: string) -> DeepQueryResult",
+    "description": "Routes long-form query to local Nūs server fallback",
+    "handler": "companion/index.js:1366",
+    "invoker": "companion/preload.js:24"
+  },
+  {
+    "channel": "companion:desktop:tour",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates desktop tour channel interactions",
+    "handler": "companion/index.js:1336",
+    "invoker": "companion/preload.js:21"
+  },
+  {
+    "channel": "companion:file:ask",
+    "direction": "Renderer -> Main",
+    "signature": "(payload: { filePath: string, question: string }) -> void",
+    "description": "Processes question over dropped document or syllabus file",
+    "handler": "companion/index.js:1396",
+    "invoker": "companion/preload.js:57, companion/preload.js:57"
+  },
+  {
+    "channel": "companion:guide:ask",
+    "direction": "Renderer -> Main",
+    "signature": "(payload: { question: string, rect?: number[] }) -> void",
+    "description": "Initiates step-by-step visual guidance sequence",
+    "handler": "companion/index.js:1460",
+    "invoker": "companion/preload.js:38, companion/preload.js:38"
+  },
+  {
+    "channel": "companion:guide:dismiss",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Winds up active visual thread and returns Knot to idle",
+    "handler": "companion/index.js:1425, companion/index.js:1442",
+    "invoker": "companion/preload.js:44, companion/preload.js:44"
+  },
+  {
+    "channel": "companion:guide:keep",
+    "direction": "Renderer -> Main",
+    "signature": "(record: Object) -> void",
+    "description": "Saves verified step-by-step walkthrough for instant offline replay",
+    "handler": "companion/index.js:1458",
+    "invoker": "companion/preload.js:45, companion/preload.js:45"
+  },
+  {
+    "channel": "companion:guide:skip",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Advances to next step without waiting for target click",
+    "handler": "companion/index.js:1459",
+    "invoker": "companion/preload.js:46, companion/preload.js:46"
+  },
+  {
+    "channel": "companion:guide:warm",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates guide warm channel interactions",
+    "handler": "companion/index.js:1440",
+    "invoker": "companion/preload.js:40, companion/preload.js:40"
+  },
+  {
+    "channel": "companion:keys:release",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates keys release channel interactions",
+    "handler": "companion/index.js:1394",
+    "invoker": "companion/preload.js:36, companion/preload.js:36"
+  },
+  {
+    "channel": "companion:knot:at",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { x: number, y: number, w: number, h: number }",
+    "description": "Queries physical bounding box of Knot on active monitor",
+    "handler": "companion/index.js:1416",
+    "invoker": "companion/preload.js:52, companion/preload.js:52"
+  },
+  {
+    "channel": "companion:knot:corner:set",
+    "direction": "Renderer -> Main",
+    "signature": "(corner: \"tl\"|\"tr\"|\"bl\"|\"br\") -> void",
+    "description": "Docks Knot to specified monitor corner",
+    "handler": "companion/index.js:1399",
+    "invoker": "companion/preload.js:48"
+  },
+  {
+    "channel": "companion:knot:pos:set",
+    "direction": "Renderer -> Main",
+    "signature": "(pos: { fx: number, fy: number }) -> void",
+    "description": "Saves fractional screen coordinates of free-floating Knot",
+    "handler": "companion/index.js:1406",
+    "invoker": "companion/preload.js:50"
+  },
+  {
+    "channel": "companion:log",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates log channel interactions",
+    "handler": "companion/index.js:1525",
+    "invoker": "companion/preload.js:58, companion/preload.js:58"
+  },
+  {
+    "channel": "companion:mic:pcm",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates mic pcm channel interactions",
+    "handler": "companion/index.js:1368",
+    "invoker": "companion/preload.js:25, companion/preload.js:25"
+  },
+  {
+    "channel": "companion:mouse:ignore",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates mouse ignore channel interactions",
+    "handler": "companion/index.js:1376",
+    "invoker": "companion/preload.js:28, companion/preload.js:28"
+  },
+  {
+    "channel": "companion:mouse:note",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates mouse note channel interactions",
+    "handler": "companion/index.js:1386",
+    "invoker": "companion/preload.js:30, companion/preload.js:30"
+  },
+  {
+    "channel": "companion:nus-context:status",
+    "direction": "Renderer -> Main",
+    "signature": "() -> NusContextStatus",
+    "description": "Queries whether semester context is linked and available",
+    "handler": "companion/index.js:1356",
+    "invoker": "companion/preload.js:22"
+  },
+  {
+    "channel": "companion:open-pane",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates open pane channel interactions",
+    "handler": "companion/index.js:1522",
+    "invoker": "companion/preload.js:53, companion/preload.js:53"
+  },
+  {
+    "channel": "companion:pack:status",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { packLoaded: boolean, sparLoaded: boolean }",
+    "description": "Checks if live meeting pack and spar pack are mounted",
+    "handler": "companion/index.js:1335",
+    "invoker": "companion/preload.js:19"
+  },
+  {
+    "channel": "companion:ptt:pcm",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates ptt pcm channel interactions",
+    "handler": "companion/index.js:1369",
+    "invoker": "companion/preload.js:26, companion/preload.js:26"
+  },
+  {
+    "channel": "companion:settings:get",
+    "direction": "Renderer -> Main",
+    "signature": "() -> PublicCompanionSettings",
+    "description": "Retrieves current overlay settings and active hotkey configuration",
+    "handler": "companion/index.js:1328, companion/index.js:1323",
+    "invoker": "companion/preload.js:11"
+  },
+  {
+    "channel": "companion:settings:open",
+    "direction": "Renderer -> Main",
+    "signature": "(section?: string) -> { ok: boolean }",
+    "description": "Opens Home Dashboard focused to specified settings tab",
+    "handler": "companion/index.js:1351",
+    "invoker": "companion/preload.js:14"
+  },
+  {
+    "channel": "companion:settings:set",
+    "direction": "Renderer -> Main",
+    "signature": "(patch: Partial<CompanionSettings>) -> AppliedSettings",
+    "description": "Applies overlay settings changes and rebinds global hotkeys",
+    "handler": "companion/index.js:1331, companion/index.js:1323",
+    "invoker": "companion/preload.js:12"
+  },
+  {
+    "channel": "companion:shortcut:assist:set",
+    "direction": "Renderer -> Main",
+    "signature": "(accelerator: string) -> { ok: boolean, accelerator: string }",
+    "description": "Rebinds primary Assist shortcut",
+    "handler": "companion/index.js:1332",
+    "invoker": "companion/preload.js:15"
+  },
+  {
+    "channel": "companion:spar:reset",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Resets rehearsal roleplay session history",
+    "handler": "companion/index.js:1360",
+    "invoker": "companion/preload.js:23"
+  },
+  {
+    "channel": "companion:strand:arrived",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates strand arrived channel interactions",
+    "handler": "companion/index.js:1457",
+    "invoker": "companion/preload.js:47, companion/preload.js:47"
+  },
+  {
+    "channel": "companion:system:pcm",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates system pcm channel interactions",
+    "handler": "companion/index.js:1375",
+    "invoker": "companion/preload.js:27, companion/preload.js:27"
+  },
+  {
+    "channel": "companion:touchpad:event",
+    "direction": "Renderer -> Main",
+    "signature": "(ev: TouchEvent) -> void",
+    "description": "Dispatches synthetic touch-pad gesture to active window",
+    "handler": "companion/index.js",
+    "invoker": "companion/touch-pad-preload.js:5, companion/touch-pad-preload.js:5"
+  },
+  {
+    "channel": "companion:touchpad:focus",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { focused: boolean }",
+    "description": "Queries whether active window has native keyboard focus",
+    "handler": "companion/index.js:1395",
+    "invoker": "companion/preload.js:34, companion/preload.js:34"
+  },
+  {
+    "channel": "companion:touchpad:rects",
+    "direction": "Renderer -> Main",
+    "signature": "() -> TouchRect[]",
+    "description": "Queries interactive bounding boxes for touch target overlay",
+    "handler": "companion/index.js:1389",
+    "invoker": "companion/preload.js:32, companion/preload.js:32"
+  },
+  {
+    "channel": "companion:touchpad:seen",
+    "direction": "Renderer -> Main",
+    "signature": "(ids: string[]) -> void",
+    "description": "Notifies main process of recognized interactive controls",
+    "handler": "companion/index.js:1390",
+    "invoker": "companion/preload.js:33, companion/preload.js:33"
+  },
+  {
+    "channel": "companion:voice:say",
+    "direction": "Renderer -> Main",
+    "signature": "(text: string) -> void",
+    "description": "Synthesizes and speaks text using Kokoro TTS engine",
+    "handler": "companion/index.js:1446",
+    "invoker": "companion/preload.js:42"
+  },
+  {
+    "channel": "companion:voice:stop",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Silences Kokoro speech synthesizer immediately",
+    "handler": "companion/index.js:1456",
+    "invoker": "companion/preload.js:43, companion/preload.js:43"
+  },
+  {
+    "channel": "cursor:away",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates away channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:4625"
+  },
+  {
+    "channel": "cursor:probe",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates probe channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:4628"
+  },
+  {
+    "channel": "daily:line",
+    "direction": "Main -> Renderer",
+    "signature": "{ line: string, date: string }",
+    "description": "Presents once-per-day proactive motivation / planning line",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:624"
+  },
+  {
+    "channel": "focus:guard",
+    "direction": "Renderer -> Main",
+    "signature": "{ active: boolean, blockedFeed?: string, remainingMs?: number }",
+    "description": "Pushes focus guard status and remaining distraction-block timer",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:1752, companion/index.js:1759, companion/index.js:1760, companion/index.js:1762"
+  },
+  {
+    "channel": "guide:bubble",
+    "direction": "Main -> Renderer",
+    "signature": "{ text: string, anchor: { x: number, y: number }, ms?: number }",
+    "description": "Paints instructional speech bubble adjacent to reticle",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:653, companion/index.js:657, companion/index.js:672, companion/index.js:706, companion/index.js:1680, companion/index.js:1721, companion/index.js:2026, companion/index.js:2329, companion/index.js:3069, companion/index.js:3688, companion/index.js:3988, companion/index.js:3999, companion/index.js:4074, companion/index.js:4080, companion/index.js:4175, companion/index.js:4342, companion/index.js:4366, companion/index.js:4411, companion/index.js:4441, companion/index.js:4492, companion/src/guide/assignment.js:135, companion/src/guide/assignment.js:587, companion/src/guide/assignment.js:624, companion/src/guide/session.js:732, companion/src/guide/session.js:749, companion/src/hands/agent.js:282, companion/src/hands/agent.js:311, companion/src/tasks/surface.js:52, companion/src/tasks/surface.js:61, companion/src/tasks/surface.js:67, companion/src/tasks/surface.js:73"
+  },
+  {
+    "channel": "guide:circle",
+    "direction": "Main -> Renderer",
+    "signature": "{ payload: any }",
+    "description": "Manages or coordinates circle channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:3820"
+  },
+  {
+    "channel": "guide:done",
+    "direction": "Main -> Renderer",
+    "signature": "{ summary: string, stepsCompleted: number }",
+    "description": "Signals successful completion of multi-step walkthrough",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:1687, companion/index.js:3092, companion/index.js:3655, companion/index.js:3764, companion/index.js:4377, companion/index.js:4517, companion/src/guide/assignment.js:157, companion/src/guide/assignment.js:616, companion/src/guide/session.js:210, companion/src/guide/session.js:753"
+  },
+  {
+    "channel": "guide:hint",
+    "direction": "Main -> Renderer",
+    "signature": "{ text: string, ms: number }",
+    "description": "Displays brief status or intermediate feedback hint",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:1685, companion/index.js:1688, companion/index.js:1689, companion/index.js:1710, companion/index.js:2043, companion/index.js:2197, companion/index.js:3064, companion/index.js:3193, companion/index.js:3209, companion/index.js:3361, companion/index.js:4062, companion/src/guide/assignment.js:159, companion/src/guide/assignment.js:350, companion/src/guide/assignment.js:627, companion/src/guide/session.js:659, companion/src/tasks/surface.js:40, companion/src/tasks/surface.js:46"
+  },
+  {
+    "channel": "guide:retract",
+    "direction": "Main -> Renderer",
+    "signature": "()",
+    "description": "Retracts animated bezier thread back into Knot body",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:2200, companion/index.js:3726, companion/src/guide/session.js:591"
+  },
+  {
+    "channel": "guide:say",
+    "direction": "Main -> Renderer",
+    "signature": "{ text: string, voice?: string }",
+    "description": "Instructs renderer to speak guidance cue",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:2197, companion/index.js:3362, companion/index.js:3391, companion/index.js:3430, companion/index.js:3479, companion/index.js:3992, companion/index.js:4062, companion/src/guide/session.js:660"
+  },
+  {
+    "channel": "guide:state",
+    "direction": "Main -> Renderer",
+    "signature": "{ state: \"idle\"|\"reading\"|\"unwinding\"|\"pointing\"|\"done\", task?: string }",
+    "description": "Pushes Guide state machine transition to Knot overlay",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:1509, companion/index.js:2018, companion/index.js:2820, companion/index.js:2821, companion/index.js:3068, companion/index.js:3219, companion/index.js:3263, companion/index.js:3314, companion/index.js:4057, companion/index.js:4151, companion/index.js:4160, companion/index.js:4197, companion/index.js:4307, companion/index.js:4345, companion/index.js:4365, companion/index.js:4401, companion/index.js:4410, companion/index.js:4443, companion/index.js:4490, companion/index.js:4516, companion/index.js:4520, companion/src/guide/assignment.js:134, companion/src/guide/assignment.js:158, companion/src/guide/assignment.js:385, companion/src/guide/assignment.js:453, companion/src/guide/assignment.js:558, companion/src/guide/assignment.js:577, companion/src/guide/assignment.js:592, companion/src/guide/assignment.js:623, companion/src/guide/session.js:108, companion/src/hands/agent.js:83, companion/src/hands/agent.js:317, companion/src/tasks/surface.js:39, companion/src/tasks/surface.js:51, companion/src/tasks/surface.js:56, companion/src/tasks/surface.js:60, companion/src/tasks/surface.js:66, companion/src/tasks/surface.js:72, companion/src/tasks/surface.js:79"
+  },
+  {
+    "channel": "guide:target",
+    "direction": "Main -> Renderer",
+    "signature": "{ x: number, y: number, w: number, h: number, label: string, sure: boolean }",
+    "description": "Directs Knot thread reticle to settle on target UI control",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:2169, companion/index.js:3680, companion/index.js:3750, companion/index.js:4423, companion/index.js:4530, companion/src/guide/session.js:711"
+  },
+  {
+    "channel": "guide:update",
+    "direction": "Main -> Renderer",
+    "signature": "{ payload: any }",
+    "description": "Manages or coordinates update channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/src/guide/session.js:584"
+  },
+  {
+    "channel": "hands:state",
+    "direction": "Renderer -> Main",
+    "signature": "{ state: \"idle\"|\"running\"|\"asking\"|\"done\", goal?: string, step?: number }",
+    "description": "Streams Hands computer-use agent execution status",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:2190, companion/index.js:2205, companion/index.js:3647, companion/index.js:3648, companion/index.js:3687, companion/index.js:3695, companion/index.js:3724, companion/index.js:3765"
+  },
+  {
+    "channel": "home:",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates  channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/home/preload.js:2"
+  },
+  {
+    "channel": "home:account",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates account channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:107, src/main-companion.js:145, src/main-companion.js:657, src/main-companion.js:663"
+  },
+  {
+    "channel": "home:account:cancel",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Cancels pending OAuth authentication listener",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:delete",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Deletes user account and associated cloud backups",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:dismiss",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Dismisses account sign-in prompt notification",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:link",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean, linkCode: string }",
+    "description": "Generates or verifies desktop installation linking code",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:signin",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean, error?: string, cancelled?: boolean }",
+    "description": "Launches Supabase OAuth PKCE sign-in flow via system browser",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:signout",
+    "direction": "Renderer -> Main",
+    "signature": "() -> AccountState",
+    "description": "Clears user session tokens and revokes cloud credentials",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:status",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { signedIn: boolean, user: Object|null, email: string|null, syncing: boolean }",
+    "description": "Checks Supabase account sign-in state and cloud sync status",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:sync",
+    "direction": "Renderer -> Main",
+    "signature": "(enabled: boolean) -> AccountState",
+    "description": "Enables or disables cross-device cloud settings synchronization",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:sync-now",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean, lastSync: string }",
+    "description": "Forces immediate bi-directional cloud settings synchronization",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:account:unlink",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Unlinks installation from user account",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:activity",
+    "direction": "Renderer -> Main",
+    "signature": "() -> UsageLedgerRow[]",
+    "description": "Queries last 50 telemetry/usage activity entries from usage ledger",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:control",
+    "direction": "Renderer -> Main",
+    "signature": "(action: \"show\"|\"hide\"|\"move-tl\"|\"move-tr\"|\"move-bl\"|\"move-br\"|\"island\") -> { ok: boolean }",
+    "description": "Controls Knot overlay position, corner docking, or toggle visibility",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:feedback:send",
+    "direction": "Renderer -> Main",
+    "signature": "(feedback: { text: string, category: string, rating?: number }) -> { ok: boolean }",
+    "description": "Submits user telemetry and issue feedback to developer queue",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:feedback:status",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { outboxCount: number, lastSent: string|null }",
+    "description": "Checks queue length of pending outbound feedback notes",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:folders:add",
+    "direction": "Renderer -> Main",
+    "signature": "(folderPath: string) -> FolderRecord",
+    "description": "Adds local folder for automatic syllabus and coursework ingestion",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:folders:list",
+    "direction": "Renderer -> Main",
+    "signature": "() -> FolderRecord[]",
+    "description": "Lists indexed course folders and monitored directories",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:folders:reindex",
+    "direction": "Renderer -> Main",
+    "signature": "(id: number) -> { ok: boolean }",
+    "description": "Forces full re-parse and text extraction of course folder",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:folders:remove",
+    "direction": "Renderer -> Main",
+    "signature": "(id: number) -> { ok: boolean }",
+    "description": "Removes indexed course directory",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:folders:toggle",
+    "direction": "Renderer -> Main",
+    "signature": "(id: number, enabled: boolean) -> { ok: boolean }",
+    "description": "Pauses or resumes folder sync and file watching",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:indexing",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates indexing channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:555"
+  },
+  {
+    "channel": "home:intents",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates intents channel interactions",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:keeps:forget",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates keeps forget channel interactions",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:keeps:list",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates keeps list channel interactions",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:keys:test",
+    "direction": "Renderer -> Main",
+    "signature": "(keys: { gemini?: string, anthropic?: string, openai?: string }) -> TestResults",
+    "description": "Validates API credentials against provider endpoints",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:knot",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates knot channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:568"
+  },
+  {
+    "channel": "home:knot:word",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates knot word channel interactions",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:map:get",
+    "direction": "Renderer -> Main",
+    "signature": "() -> SemesterMapData",
+    "description": "Generates visualized academic semester progress graph",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:map:set",
+    "direction": "Renderer -> Main",
+    "signature": "(data: SemesterMapData) -> { ok: boolean }",
+    "description": "Updates course schedule and milestone dates",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:memory:add",
+    "direction": "Renderer -> Main",
+    "signature": "(key: string, value: string) -> MemoryPanelData",
+    "description": "Adds a persistent user fact (e.g. major, preferred tone, bio)",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:memory:forget-source",
+    "direction": "Renderer -> Main",
+    "signature": "(sourceId: number) -> { ok: boolean }",
+    "description": "Deletes memories derived from a specific document source",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:memory:import",
+    "direction": "Renderer -> Main",
+    "signature": "(filePath: string) -> { ok: boolean, count: number }",
+    "description": "Imports memories or profile facts from an external JSON/text file",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:memory:panel",
+    "direction": "Renderer -> Main",
+    "signature": "() -> MemoryPanelData",
+    "description": "Fetches persistent user profile facts and knowledge context",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:memory:prompt",
+    "direction": "Renderer -> Main",
+    "signature": "() -> string",
+    "description": "Generates formatted prompt block of user memory for LLM injection",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:memory:remove",
+    "direction": "Renderer -> Main",
+    "signature": "(id: string) -> MemoryPanelData",
+    "description": "Removes a remembered user fact",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:messages",
+    "direction": "Renderer -> Main",
+    "signature": "(sessionId: number) -> MessageRow[]",
+    "description": "Retrieves ordered transcript messages for a given session",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:notes:list",
+    "direction": "Renderer -> Main",
+    "signature": "() -> NoteItem[]",
+    "description": "Returns quick notes taken during calls and meetings",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:open-external",
+    "direction": "Renderer -> Main",
+    "signature": "(url: string) -> void",
+    "description": "Safely launches external URL in system default browser",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:project:continue",
+    "direction": "Renderer -> Main",
+    "signature": "(projectId: number) -> { ok: boolean }",
+    "description": "Resumes autonomous execution on multi-step project",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:ptt:set",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates ptt set channel interactions",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates recall channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:563"
+  },
+  {
+    "channel": "home:recall:forget",
+    "direction": "Renderer -> Main",
+    "signature": "(docId: number) -> { ok: boolean }",
+    "description": "Deletes indexed document, BM25 tokens, and embedding vectors",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall:import-file",
+    "direction": "Renderer -> Main",
+    "signature": "(filePath: string) -> { ok: boolean, docId: number }",
+    "description": "Parses and indexes individual PDF, DOCX, or MD file into vector vault",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall:import-folder",
+    "direction": "Renderer -> Main",
+    "signature": "(folderPath: string) -> { ok: boolean, imported: number }",
+    "description": "Batch indexes directory of documents into vector store",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall:panel",
+    "direction": "Renderer -> Main",
+    "signature": "() -> RecallPanelData",
+    "description": "Returns status of knowledge vault, indexed documents, and chunk counts",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall:topics",
+    "direction": "Renderer -> Main",
+    "signature": "() -> TopicSummary[]",
+    "description": "Returns cluster analysis of extracted knowledge topics",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall:vault",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean, path: string|null }",
+    "description": "Displays folder picker to set Obsidian/notes knowledge vault directory",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall:vault-clear",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Disconnects active knowledge vault directory",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall:watch",
+    "direction": "Renderer -> Main",
+    "signature": "(enabled: boolean) -> { ok: boolean }",
+    "description": "Toggles file watcher on Downloads / watchFolder for AI chat export archives",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:recall:watch-folder",
+    "direction": "Renderer -> Main",
+    "signature": "(folderPath: string) -> { ok: boolean }",
+    "description": "Configures custom directory to monitor for document imports",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:reminders",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates reminders channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:562"
+  },
+  {
+    "channel": "home:reminders:list",
+    "direction": "Renderer -> Main",
+    "signature": "() -> Reminder[]",
+    "description": "Fetches active scheduled timers and reminders",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:reminders:remove",
+    "direction": "Renderer -> Main",
+    "signature": "(id: number) -> { ok: boolean }",
+    "description": "Cancels scheduled notification timer",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:routines:delete",
+    "direction": "Renderer -> Main",
+    "signature": "(name: string) -> { ok: boolean }",
+    "description": "Deletes a saved voice/action macro routine",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:routines:list",
+    "direction": "Renderer -> Main",
+    "signature": "() -> Routine[]",
+    "description": "Lists automated reflex macro routines",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:save-state",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates save state channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:640"
+  },
+  {
+    "channel": "home:search",
+    "direction": "Renderer -> Main",
+    "signature": "(query: string) -> SearchResult[]",
+    "description": "Global full-text search across courses, tasks, notes, and messages",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:session:export",
+    "direction": "Renderer -> Main",
+    "signature": "(sessionId: number) -> { ok: boolean, path: string }",
+    "description": "Exports session transcript and audio metadata to Markdown/JSON",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:sessions",
+    "direction": "Renderer -> Main",
+    "signature": "() -> CompanionSession[]",
+    "description": "Queries recent voice/guide companion interaction sessions",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:settings",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates settings channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:566"
+  },
+  {
+    "channel": "home:settings:get",
+    "direction": "Renderer -> Main",
+    "signature": "() -> PublicSettingsObject",
+    "description": "Fetches decrypted settings safely filtered for UI display",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:settings:set",
+    "direction": "Renderer -> Main",
+    "signature": "(patch: Partial<CompanionSettings>) -> void",
+    "description": "Applies settings patch and persists via safeStorage DPAPI",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:state",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates state channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:136, src/main-companion.js:564, src/main-companion.js:623, src/main-companion.js:624"
+  },
+  {
+    "channel": "home:stats:source",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates stats source channel interactions",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:status",
+    "direction": "Renderer -> Main",
+    "signature": "() -> CompanionStatus & AIStatus & Hotkeys",
+    "description": "Queries runtime status of companion, speech engine, AI backend, and hotkeys",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:task:action",
+    "direction": "Renderer -> Main",
+    "signature": "(payload: { id: number, action: \"toggle\"|\"edit\"|\"snooze\"|\"run\" }) -> Result",
+    "description": "Executes lifecycle transition or triggers autonomous execution on a task",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:tasks",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates tasks channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:567"
+  },
+  {
+    "channel": "home:tasks:delete",
+    "direction": "Renderer -> Main",
+    "signature": "(taskId: number) -> { ok: boolean }",
+    "description": "Deletes a task and cascading task steps from database",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:tasks:list",
+    "direction": "Renderer -> Main",
+    "signature": "() -> TaskRow[]",
+    "description": "Returns all pending academic and computer tasks from SQLite nus.db",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:tour",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates tour channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:575"
+  },
+  {
+    "channel": "home:tour:skip",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Marks onboarding tour as completed",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:tour:start",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Launches step-by-step interactive onboarding tour",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:tour:state",
+    "direction": "Renderer -> Main",
+    "signature": "() -> TourState",
+    "description": "Returns current onboarding card progress",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:update",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates update channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:187, src/main-companion.js:204"
+  },
+  {
+    "channel": "home:update:check",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { available: boolean, version?: string, url?: string }",
+    "description": "Queries GitHub releases for signed application updates",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:update:dismiss",
+    "direction": "Renderer -> Main",
+    "signature": "() -> void",
+    "description": "Suppresses update banner for current version",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:update:run",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Initiates background download and staging of latest release",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:view",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates view channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:558, src/main-companion.js:559"
+  },
+  {
+    "channel": "home:voice",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates voice channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "src/main-companion.js:561"
+  },
+  {
+    "channel": "home:voice:install",
+    "direction": "Renderer -> Main",
+    "signature": "(voiceName: string) -> { ok: boolean }",
+    "description": "Downloads and unpacks optional voice models",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "home:voice:status",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { installed: boolean, model: string, voiceList: string[] }",
+    "description": "Checks Whisper STT and Kokoro TTS speech daemon status",
+    "handler": "src/main-companion.js:335",
+    "invoker": "companion/preload.js"
+  },
+  {
+    "channel": "knot:backdrop",
+    "direction": "Main -> Renderer",
+    "signature": "(dimmed: boolean)",
+    "description": "Toggles full-screen transparent dark vignette for focused guidance",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:299"
+  },
+  {
+    "channel": "knot:corner",
+    "direction": "Main -> Renderer",
+    "signature": "(corner: \"tl\"|\"tr\"|\"bl\"|\"br\")",
+    "description": "Animates Knot body to specified screen corner",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:390, companion/index.js:1287, companion/index.js:1402"
+  },
+  {
+    "channel": "knot:island",
+    "direction": "Main -> Renderer",
+    "signature": "(enabled: boolean)",
+    "description": "Transitions Knot between free-floating mark and docked top-center island pill",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:396, companion/index.js:1293"
+  },
+  {
+    "channel": "knot:move",
+    "direction": "Main -> Renderer",
+    "signature": "{ dx: number, dy: number }",
+    "description": "Applies delta motion spring to Knot canvas",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:258"
+  },
+  {
+    "channel": "knot:pos",
+    "direction": "Main -> Renderer",
+    "signature": "{ payload: any }",
+    "description": "Manages or coordinates pos channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:318, companion/index.js:394, companion/index.js:1293, companion/index.js:1411"
+  },
+  {
+    "channel": "knot:set",
+    "direction": "Main -> Renderer",
+    "signature": "{ payload: any }",
+    "description": "Manages or coordinates set channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:389, companion/index.js:1116"
+  },
+  {
+    "channel": "knot:size",
+    "direction": "Main -> Renderer",
+    "signature": "{ payload: any }",
+    "description": "Manages or coordinates size channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:268, companion/index.js:395"
+  },
+  {
+    "channel": "llm:busy",
+    "direction": "Main -> Renderer",
+    "signature": "{ payload: any }",
+    "description": "Manages or coordinates busy channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:789, companion/index.js:1511, companion/index.js:3933, companion/index.js:4195, companion/index.js:4343, companion/index.js:4500"
+  },
+  {
+    "channel": "llm:done",
+    "direction": "Main -> Renderer",
+    "signature": "{ fullText: string, durationMs: number }",
+    "description": "Signals that LLM response generation completed",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:816, companion/index.js:823, companion/index.js:842, companion/index.js:934, companion/index.js:998"
+  },
+  {
+    "channel": "llm:error",
+    "direction": "Main -> Renderer",
+    "signature": "{ message: string, code?: string }",
+    "description": "Displays error banner for failed LLM inference",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:805, companion/index.js:833, companion/index.js:838, companion/index.js:854, companion/index.js:937, companion/index.js:997"
+  },
+  {
+    "channel": "llm:start",
+    "direction": "Main -> Renderer",
+    "signature": "{ mode: string, model: string }",
+    "description": "Signals that LLM inference stream has begun",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:803, companion/index.js:831, companion/index.js:851, companion/index.js:992"
+  },
+  {
+    "channel": "llm:token",
+    "direction": "Main -> Renderer",
+    "signature": "(delta: string)",
+    "description": "Streams individual text tokens to overlay bubble",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:816, companion/index.js:822, companion/index.js:841, companion/index.js:914, companion/index.js:993, companion/index.js:996"
+  },
+  {
+    "channel": "mouse:forced",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates forced channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:4552"
+  },
+  {
+    "channel": "ptt:state",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates state channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:2834, companion/index.js:3262, companion/index.js:3294"
+  },
+  {
+    "channel": "quick:open",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates open channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:703, companion/index.js:1018, companion/index.js:4335, companion/index.js:4431"
+  },
+  {
+    "channel": "settings:changed",
+    "direction": "Main -> Renderer",
+    "signature": "(settings: PublicSettings)",
+    "description": "Broadcasts live settings modifications across all windows",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:1297, companion/index.js:1316"
+  },
+  {
+    "channel": "spar:state",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates state channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:919, companion/index.js:1363"
+  },
+  {
+    "channel": "tasks:event",
+    "direction": "Main -> Renderer",
+    "signature": "{ id: string, type: string, state: string, data: Object }",
+    "description": "Streams supervisor event (started, step, needs_input, review, done)",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:400, companion/index.js:1292, companion/index.js:2292, companion/index.js:4288, companion/src/tasks/surface.js:33, companion/src/tasks/surface.js:87"
+  },
+  {
+    "channel": "tasks:windows",
+    "direction": "Renderer -> Main",
+    "signature": "{ open: WindowSummary[] }",
+    "description": "Broadcasts top-level window titles for task executor targeting",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:2444"
+  },
+  {
+    "channel": "touchpad:event",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates event channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:4563"
+  },
+  {
+    "channel": "tour:card",
+    "direction": "Main -> Renderer",
+    "signature": "{ step: number, title: string, body: string, action?: string }",
+    "description": "Renders onboarding tour card over active interface",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:3495"
+  },
+  {
+    "channel": "tour:end",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates end channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:3766"
+  },
+  {
+    "channel": "tour:update",
+    "direction": "Renderer -> Main",
+    "signature": "() -> { ok: boolean }",
+    "description": "Manages or coordinates update channel interactions",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:3515, companion/index.js:3535, companion/index.js:3536, companion/index.js:3543, companion/index.js:3550, companion/index.js:3552, companion/index.js:3559, companion/index.js:3567, companion/index.js:3577, companion/index.js:3581, companion/index.js:3592, companion/index.js:3600, companion/index.js:3609, companion/index.js:3612, companion/index.js:3622, companion/index.js:3626, companion/index.js:3637, companion/index.js:3646, companion/index.js:3647, companion/index.js:3648, companion/index.js:3663, companion/index.js:3669, companion/index.js:3674, companion/index.js:3676, companion/index.js:3686, companion/index.js:3696, companion/index.js:3728, companion/index.js:3737, companion/index.js:3743, companion/index.js:3751, companion/index.js:3756"
+  },
+  {
+    "channel": "voice:hush",
+    "direction": "Main -> Renderer",
+    "signature": "()",
+    "description": "Silences any active speech feedback when mic activates",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:175"
+  },
+  {
+    "channel": "voice:state",
+    "direction": "Main -> Renderer",
+    "signature": "{ active: boolean, engine: string }",
+    "description": "Broadcasting STT/TTS engine readiness state",
+    "handler": "companion/index.js",
+    "invoker": "companion/index.js:391, companion/index.js:1281, companion/index.js:2058"
+  }
+]

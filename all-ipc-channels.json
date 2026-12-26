@@ -1,0 +1,2081 @@
+{
+  "home:": {
+    "handles": [],
+    "ons": [],
+    "invokes": [
+      "companion/home/preload.js:2"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "voice:hush": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:175"
+    ]
+  },
+  "knot:move": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:258"
+    ]
+  },
+  "knot:size": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:268",
+      "companion/index.js:395"
+    ]
+  },
+  "knot:backdrop": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:299"
+    ]
+  },
+  "knot:pos": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:318",
+      "companion/index.js:394",
+      "companion/index.js:1293",
+      "companion/index.js:1411"
+    ]
+  },
+  "capture:policy": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:335",
+      "companion/index.js:397"
+    ]
+  },
+  "knot:set": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:389",
+      "companion/index.js:1116"
+    ]
+  },
+  "knot:corner": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:390",
+      "companion/index.js:1287",
+      "companion/index.js:1402"
+    ]
+  },
+  "voice:state": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:391",
+      "companion/index.js:1281",
+      "companion/index.js:2058"
+    ]
+  },
+  "knot:island": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:396",
+      "companion/index.js:1293"
+    ]
+  },
+  "tasks:event": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:400",
+      "companion/index.js:1292",
+      "companion/index.js:2292",
+      "companion/index.js:4288",
+      "companion/src/tasks/surface.js:33",
+      "companion/src/tasks/surface.js:87"
+    ]
+  },
+  "status": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:468",
+      "companion/index.js:501",
+      "companion/index.js:513",
+      "companion/index.js:515",
+      "companion/index.js:531",
+      "companion/index.js:544",
+      "companion/index.js:864",
+      "companion/index.js:869",
+      "companion/index.js:4396",
+      "companion/src/guide/session.js:117",
+      "companion/src/hands/agent.js:136"
+    ]
+  },
+  "transcript": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:481"
+    ]
+  },
+  "capture:limit": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:532"
+    ]
+  },
+  "capture:state": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:579"
+    ]
+  },
+  "daily:line": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:624"
+    ]
+  },
+  "guide:bubble": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:653",
+      "companion/index.js:657",
+      "companion/index.js:672",
+      "companion/index.js:706",
+      "companion/index.js:1680",
+      "companion/index.js:1721",
+      "companion/index.js:2026",
+      "companion/index.js:2329",
+      "companion/index.js:3069",
+      "companion/index.js:3688",
+      "companion/index.js:3988",
+      "companion/index.js:3999",
+      "companion/index.js:4074",
+      "companion/index.js:4080",
+      "companion/index.js:4175",
+      "companion/index.js:4342",
+      "companion/index.js:4366",
+      "companion/index.js:4411",
+      "companion/index.js:4441",
+      "companion/index.js:4492",
+      "companion/src/guide/assignment.js:135",
+      "companion/src/guide/assignment.js:587",
+      "companion/src/guide/assignment.js:624",
+      "companion/src/guide/session.js:732",
+      "companion/src/guide/session.js:749",
+      "companion/src/hands/agent.js:282",
+      "companion/src/hands/agent.js:311",
+      "companion/src/tasks/surface.js:52",
+      "companion/src/tasks/surface.js:61",
+      "companion/src/tasks/surface.js:67",
+      "companion/src/tasks/surface.js:73"
+    ]
+  },
+  "quick:open": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:703",
+      "companion/index.js:1018",
+      "companion/index.js:4335",
+      "companion/index.js:4431"
+    ]
+  },
+  "llm:busy": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:789",
+      "companion/index.js:1511",
+      "companion/index.js:3933",
+      "companion/index.js:4195",
+      "companion/index.js:4343",
+      "companion/index.js:4500"
+    ]
+  },
+  "llm:start": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:803",
+      "companion/index.js:831",
+      "companion/index.js:851",
+      "companion/index.js:992"
+    ]
+  },
+  "llm:error": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:805",
+      "companion/index.js:833",
+      "companion/index.js:838",
+      "companion/index.js:854",
+      "companion/index.js:937",
+      "companion/index.js:997"
+    ]
+  },
+  "llm:token": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:816",
+      "companion/index.js:822",
+      "companion/index.js:841",
+      "companion/index.js:914",
+      "companion/index.js:993",
+      "companion/index.js:996"
+    ]
+  },
+  "llm:done": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:816",
+      "companion/index.js:823",
+      "companion/index.js:842",
+      "companion/index.js:934",
+      "companion/index.js:998"
+    ]
+  },
+  "spar:state": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:919",
+      "companion/index.js:1363"
+    ]
+  },
+  "settings:changed": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:1297",
+      "companion/index.js:1316"
+    ]
+  },
+  "companion:settings:get": {
+    "handles": [
+      "companion/index.js:1328",
+      "companion/index.js:1323"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:11"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:settings:set": {
+    "handles": [
+      "companion/index.js:1331",
+      "companion/index.js:1323"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:12"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:shortcut:assist:set": {
+    "handles": [
+      "companion/index.js:1332"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:15"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:capture:toggle": {
+    "handles": [
+      "companion/index.js:1333"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:17"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:capture:state": {
+    "handles": [
+      "companion/index.js:1334"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:18"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:pack:status": {
+    "handles": [
+      "companion/index.js:1335"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:19"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:desktop:tour": {
+    "handles": [
+      "companion/index.js:1336"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:21"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:ai:ready": {
+    "handles": [
+      "companion/index.js:1341"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:20"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:settings:open": {
+    "handles": [
+      "companion/index.js:1351"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:14"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:nus-context:status": {
+    "handles": [
+      "companion/index.js:1356"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:22"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:spar:reset": {
+    "handles": [
+      "companion/index.js:1360"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:23"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:deep:query": {
+    "handles": [
+      "companion/index.js:1366"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:24"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:ask": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1367"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:16"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:16"
+    ]
+  },
+  "companion:mic:pcm": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1368"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:25"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:25"
+    ]
+  },
+  "companion:ptt:pcm": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1369"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:26"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:26"
+    ]
+  },
+  "companion:system:pcm": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1375"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:27"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:27"
+    ]
+  },
+  "companion:mouse:ignore": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1376"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:28"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:28"
+    ]
+  },
+  "companion:mouse:note": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1386"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:30"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:30"
+    ]
+  },
+  "companion:touchpad:rects": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1389"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:32"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:32"
+    ]
+  },
+  "companion:touchpad:seen": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1390"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:33"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:33"
+    ]
+  },
+  "companion:keys:release": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1394"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:36"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:36"
+    ]
+  },
+  "companion:touchpad:focus": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1395"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:34"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:34"
+    ]
+  },
+  "companion:file:ask": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1396"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:57"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:57"
+    ]
+  },
+  "companion:knot:corner:set": {
+    "handles": [
+      "companion/index.js:1399"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:48"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:knot:pos:set": {
+    "handles": [
+      "companion/index.js:1406"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:50"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:knot:at": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1416"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:52"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:52"
+    ]
+  },
+  "companion:guide:dismiss": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1425",
+      "companion/index.js:1442"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:44"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:44"
+    ]
+  },
+  "companion:guide:warm": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1440"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:40"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:40"
+    ]
+  },
+  "companion:voice:say": {
+    "handles": [
+      "companion/index.js:1446"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:42"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "companion:voice:stop": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1456"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:43"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:43"
+    ]
+  },
+  "companion:strand:arrived": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1457"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:47"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:47"
+    ]
+  },
+  "companion:guide:keep": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1458"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:45"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:45"
+    ]
+  },
+  "companion:guide:skip": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1459"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:46"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:46"
+    ]
+  },
+  "companion:guide:ask": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1460"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:38"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:38"
+    ]
+  },
+  "guide:state": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:1509",
+      "companion/index.js:2018",
+      "companion/index.js:2820",
+      "companion/index.js:2821",
+      "companion/index.js:3068",
+      "companion/index.js:3219",
+      "companion/index.js:3263",
+      "companion/index.js:3314",
+      "companion/index.js:4057",
+      "companion/index.js:4151",
+      "companion/index.js:4160",
+      "companion/index.js:4197",
+      "companion/index.js:4307",
+      "companion/index.js:4345",
+      "companion/index.js:4365",
+      "companion/index.js:4401",
+      "companion/index.js:4410",
+      "companion/index.js:4443",
+      "companion/index.js:4490",
+      "companion/index.js:4516",
+      "companion/index.js:4520",
+      "companion/src/guide/assignment.js:134",
+      "companion/src/guide/assignment.js:158",
+      "companion/src/guide/assignment.js:385",
+      "companion/src/guide/assignment.js:453",
+      "companion/src/guide/assignment.js:558",
+      "companion/src/guide/assignment.js:577",
+      "companion/src/guide/assignment.js:592",
+      "companion/src/guide/assignment.js:623",
+      "companion/src/guide/session.js:108",
+      "companion/src/hands/agent.js:83",
+      "companion/src/hands/agent.js:317",
+      "companion/src/tasks/surface.js:39",
+      "companion/src/tasks/surface.js:51",
+      "companion/src/tasks/surface.js:56",
+      "companion/src/tasks/surface.js:60",
+      "companion/src/tasks/surface.js:66",
+      "companion/src/tasks/surface.js:72",
+      "companion/src/tasks/surface.js:79"
+    ]
+  },
+  "companion:open-pane": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1522"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:53"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:53"
+    ]
+  },
+  "companion:log": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1525"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:58"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:58"
+    ]
+  },
+  "companion:assignment:painted": {
+    "handles": [],
+    "ons": [
+      "companion/index.js:1526"
+    ],
+    "invokes": [],
+    "sends": [
+      "companion/preload.js:59"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/preload.js:59"
+    ]
+  },
+  "companion:assignment:bench": {
+    "handles": [
+      "companion/index.js:1554"
+    ],
+    "ons": [],
+    "invokes": [
+      "companion/preload.js:60"
+    ],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "guide:hint": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:1685",
+      "companion/index.js:1688",
+      "companion/index.js:1689",
+      "companion/index.js:1710",
+      "companion/index.js:2043",
+      "companion/index.js:2197",
+      "companion/index.js:3064",
+      "companion/index.js:3193",
+      "companion/index.js:3209",
+      "companion/index.js:3361",
+      "companion/index.js:4062",
+      "companion/src/guide/assignment.js:159",
+      "companion/src/guide/assignment.js:350",
+      "companion/src/guide/assignment.js:627",
+      "companion/src/guide/session.js:659",
+      "companion/src/tasks/surface.js:40",
+      "companion/src/tasks/surface.js:46"
+    ]
+  },
+  "guide:done": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:1687",
+      "companion/index.js:3092",
+      "companion/index.js:3655",
+      "companion/index.js:3764",
+      "companion/index.js:4377",
+      "companion/index.js:4517",
+      "companion/src/guide/assignment.js:157",
+      "companion/src/guide/assignment.js:616",
+      "companion/src/guide/session.js:210",
+      "companion/src/guide/session.js:753"
+    ]
+  },
+  "focus:guard": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:1752",
+      "companion/index.js:1759",
+      "companion/index.js:1760",
+      "companion/index.js:1762"
+    ]
+  },
+  "guide:target": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:2169",
+      "companion/index.js:3680",
+      "companion/index.js:3750",
+      "companion/index.js:4423",
+      "companion/index.js:4530",
+      "companion/src/guide/session.js:711"
+    ]
+  },
+  "hands:state": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:2190",
+      "companion/index.js:2205",
+      "companion/index.js:3647",
+      "companion/index.js:3648",
+      "companion/index.js:3687",
+      "companion/index.js:3695",
+      "companion/index.js:3724",
+      "companion/index.js:3765"
+    ]
+  },
+  "guide:say": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:2197",
+      "companion/index.js:3362",
+      "companion/index.js:3391",
+      "companion/index.js:3430",
+      "companion/index.js:3479",
+      "companion/index.js:3992",
+      "companion/index.js:4062",
+      "companion/src/guide/session.js:660"
+    ]
+  },
+  "guide:retract": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:2200",
+      "companion/index.js:3726",
+      "companion/src/guide/session.js:591"
+    ]
+  },
+  "tasks:windows": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:2444"
+    ]
+  },
+  "assignment:paint": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:2701"
+    ]
+  },
+  "ptt:state": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:2834",
+      "companion/index.js:3262",
+      "companion/index.js:3294"
+    ]
+  },
+  "assignment:takeover": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:2840"
+    ]
+  },
+  "tour:card": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:3495"
+    ]
+  },
+  "tour:update": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:3515",
+      "companion/index.js:3535",
+      "companion/index.js:3536",
+      "companion/index.js:3543",
+      "companion/index.js:3550",
+      "companion/index.js:3552",
+      "companion/index.js:3559",
+      "companion/index.js:3567",
+      "companion/index.js:3577",
+      "companion/index.js:3581",
+      "companion/index.js:3592",
+      "companion/index.js:3600",
+      "companion/index.js:3609",
+      "companion/index.js:3612",
+      "companion/index.js:3622",
+      "companion/index.js:3626",
+      "companion/index.js:3637",
+      "companion/index.js:3646",
+      "companion/index.js:3647",
+      "companion/index.js:3648",
+      "companion/index.js:3663",
+      "companion/index.js:3669",
+      "companion/index.js:3674",
+      "companion/index.js:3676",
+      "companion/index.js:3686",
+      "companion/index.js:3696",
+      "companion/index.js:3728",
+      "companion/index.js:3737",
+      "companion/index.js:3743",
+      "companion/index.js:3751",
+      "companion/index.js:3756"
+    ]
+  },
+  "tour:end": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:3766"
+    ]
+  },
+  "guide:circle": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:3820"
+    ]
+  },
+  "mouse:forced": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:4552"
+    ]
+  },
+  "touchpad:event": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:4563"
+    ]
+  },
+  "cursor:away": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:4625"
+    ]
+  },
+  "cursor:probe": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/index.js:4628"
+    ]
+  },
+  "down": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/renderer/touch-pad.js:10"
+    ]
+  },
+  "move": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/renderer/touch-pad.js:12"
+    ]
+  },
+  "up": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/renderer/touch-pad.js:13"
+    ]
+  },
+  "cancel": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/renderer/touch-pad.js:14"
+    ]
+  },
+  "assignment:voice": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/src/guide/assignment.js:108"
+    ]
+  },
+  "guide:update": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "companion/src/guide/session.js:584"
+    ]
+  },
+  "companion:touchpad:event": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [
+      "companion/touch-pad-preload.js:5"
+    ],
+    "rendererOns": [],
+    "emitters": [
+      "companion/touch-pad-preload.js:5"
+    ]
+  },
+  "home:account": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:107",
+      "src/main-companion.js:145",
+      "src/main-companion.js:657",
+      "src/main-companion.js:663"
+    ]
+  },
+  "home:state": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:136",
+      "src/main-companion.js:564",
+      "src/main-companion.js:623",
+      "src/main-companion.js:624"
+    ]
+  },
+  "home:update": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:187",
+      "src/main-companion.js:204"
+    ]
+  },
+  "home:indexing": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:555"
+    ]
+  },
+  "home:view": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:558",
+      "src/main-companion.js:559"
+    ]
+  },
+  "home:voice": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:561"
+    ]
+  },
+  "home:reminders": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:562"
+    ]
+  },
+  "home:recall": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:563"
+    ]
+  },
+  "home:settings": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:566"
+    ]
+  },
+  "home:tasks": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:567"
+    ]
+  },
+  "home:knot": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:568"
+    ]
+  },
+  "home:tour": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:575"
+    ]
+  },
+  "home:save-state": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": [
+      "src/main-companion.js:640"
+    ]
+  },
+  "companion/home/preload.js": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:cancel": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:delete": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:dismiss": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:link": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:signin": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:signout": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:status": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:sync": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:sync-now": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:account:unlink": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:activity": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:control": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:feedback:send": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:feedback:status": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:folders:add": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:folders:list": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:folders:reindex": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:folders:remove": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:folders:toggle": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:intents": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:keeps:forget": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:keeps:list": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:keys:test": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:knot:word": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:map:get": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:map:set": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:memory:add": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:memory:forget-source": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:memory:import": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:memory:panel": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:memory:prompt": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:memory:remove": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:messages": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:notes:list": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:open-external": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:project:continue": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:ptt:set": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:forget": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:import-file": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:import-folder": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:panel": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:topics": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:vault": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:vault-clear": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:watch": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:recall:watch-folder": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:reminders:list": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:reminders:remove": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:routines:delete": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:routines:list": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:search": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:session:export": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:sessions": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:settings:get": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:settings:set": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:stats:source": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:status": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:task:action": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:tasks:delete": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:tasks:list": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:tour:skip": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:tour:start": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:tour:state": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:update:check": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:update:dismiss": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:update:run": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:voice:install": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "home:voice:status": {
+    "handles": [
+      "src/main-companion.js:335"
+    ],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "sender-frame validation candidate": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  },
+  "sender-url validation candidate": {
+    "handles": [],
+    "ons": [],
+    "invokes": [],
+    "sends": [],
+    "rendererOns": [],
+    "emitters": []
+  }
+}

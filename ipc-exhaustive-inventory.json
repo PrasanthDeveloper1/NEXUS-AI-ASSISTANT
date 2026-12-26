@@ -1,0 +1,2190 @@
+[
+  {
+    "channel": "assignment:paint",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "assignment:takeover",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "assignment:voice",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "cancel",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/renderer/touch-pad.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "capture:limit",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "capture:policy",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "capture:state",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:ai:ready",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:ask",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:assignment:bench",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:assignment:painted",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:capture:state",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:capture:toggle",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:deep:query",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:desktop:tour",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:file:ask",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:guide:ask",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:guide:dismiss",
+    "count": 4,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:guide:keep",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:guide:skip",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:guide:warm",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:keys:release",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:knot:at",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:knot:corner:set",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:knot:pos:set",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:log",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:mic:pcm",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:mouse:ignore",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:mouse:note",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:nus-context:status",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:open-pane",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:pack:status",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:ptt:pcm",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:settings:get",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:settings:open",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:settings:set",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:shortcut:assist:set",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:spar:reset",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:strand:arrived",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:system:pcm",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:touchpad:event",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/touch-pad-preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/touch-pad-preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:touchpad:focus",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:touchpad:rects",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:touchpad:seen",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "companion:voice:say",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:handle"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "companion:voice:stop",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:companionIpc:on"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "renderer:send"
+      },
+      {
+        "file": "companion/preload.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "cursor:away",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "cursor:probe",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "daily:line",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "down",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/renderer/touch-pad.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "focus:guard",
+    "count": 4,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:bubble",
+    "count": 31,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/hands/agent.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/hands/agent.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:circle",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:done",
+    "count": 10,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:hint",
+    "count": 17,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:retract",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:say",
+    "count": 8,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:state",
+    "count": 39,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/assignment.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/hands/agent.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/hands/agent.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:target",
+    "count": 6,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "guide:update",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "hands:state",
+    "count": 9,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/home/preload.js",
+        "type": "renderer:invoke"
+      }
+    ]
+  },
+  {
+    "channel": "home:account",
+    "count": 5,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:indexing",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:knot",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:recall",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:reminders",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:save-state",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:settings",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:state",
+    "count": 5,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:tasks",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:tour",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:update",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:view",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "home:voice",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "companion/home/home.js",
+        "type": "preload:api"
+      },
+      {
+        "file": "src/main-companion.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "knot:backdrop",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "knot:corner",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "knot:island",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "knot:move",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "knot:pos",
+    "count": 4,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "knot:set",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "knot:size",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "llm:busy",
+    "count": 6,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "llm:done",
+    "count": 5,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "llm:error",
+    "count": 6,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "llm:start",
+    "count": 4,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "llm:token",
+    "count": 6,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "mouse:forced",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "move",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/renderer/touch-pad.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "ptt:state",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "quick:open",
+    "count": 4,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "settings:changed",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "spar:state",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "status",
+    "count": 11,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/guide/session.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/hands/agent.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "tasks:event",
+    "count": 6,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/src/tasks/surface.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "tasks:windows",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "touchpad:event",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "tour:card",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "tour:end",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "tour:update",
+    "count": 31,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "transcript",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "up",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/renderer/touch-pad.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "voice:hush",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  },
+  {
+    "channel": "voice:state",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      },
+      {
+        "file": "companion/index.js",
+        "type": "main:send"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "runId": "20261222-141910",
+    "startedAt": "2026-12-22T08:49:10.092Z",
+    "finishedAt": "2026-12-22T08:49:51.041Z",
+    "durationSec": 40.95,
+    "mode": "l2",
+    "liveEnabled": false,
+    "set": "ALL",
+    "filter": "",
+    "semanticInitialized": true
+  },
+  "total": 0,
+  "items": []
+}

@@ -1,0 +1,133 @@
+{
+  "name": "nexus",
+  "version": "0.2.0",
+  "description": "NEXUS: the autonomous desktop companion that hears you and acts on Windows.",
+  "main": "src/main-companion.js",
+  "scripts": {
+    "start": "node scripts/dev.js",
+    "dev": "node scripts/dev.js",
+    "pack": "node scripts/pack.js",
+    "build": "node scripts/pack.js",
+    "build:installer": "electron-builder --win nsis --x64",
+    "deploy": "node scripts/deploy.js",
+    "launch": "powershell -ExecutionPolicy Bypass -File scripts/launch.ps1",
+    "upgrade-model": "node scripts/download-small-model.js",
+    "test": "node scripts/test-phases.js && node --test scripts/test-local-workflows.js scripts/test-file-search.js",
+    "evaluate": "node scripts/evaluate-agent.js",
+    "backtest": "node \"back test/run-backtest.js\"",
+    "backtest:live": "node \"back test/run-backtest.js\" --all --live"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Prasanth",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.120.0",
+    "@google/genai": "^2.18.0",
+    "exceljs": "^4.4.0",
+    "mammoth": "^1.12.1",
+    "onnxruntime-node": "1.29.0",
+    "openai": "^7.5.0",
+    "pdf-parse": "^1.1.1",
+    "sherpa-onnx-node": "^1.13.8",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "@electron/asar": "^4.3.1",
+    "electron": "^33.4.11",
+    "electron-builder": "^26.18.0",
+    "rcedit": "^5.0.2"
+  },
+  "build": {
+    "appId": "com.prasanth.nexus",
+    "productName": "NEXUS",
+    "directories": {
+      "output": "dist/installer"
+    },
+    "files": [
+      "src/**/*",
+      "companion/**/*",
+      "package.json",
+      "!companion/**/*.ps1"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "companion/src/voice/**/*",
+      "companion/src/win/**/*",
+      "companion/src/reflex/**/*",
+      "node_modules/onnxruntime-node/**/*",
+      "node_modules/sherpa-onnx-node/**/*",
+      "node_modules/sherpa-onnx-win-x64/**/*"
+    ],
+    "extraResources": [
+      { "from": "resources/chrome-extension", "to": "chrome-extension" },
+      {
+        "from": "resources/flaui-reader/publish",
+        "to": "flaui-reader"
+      },
+      {
+        "from": "Local LLM/qwen3.5-4b",
+        "to": "Local LLM/qwen3.5-4b",
+        "filter": ["Qwen3.5-4B-Q4_K_M.gguf", "mmproj-F16.gguf"]
+      },
+      {
+        "from": "resources/whisper",
+        "to": "whisper"
+      },
+      {
+        "from": "resources/whisper-models",
+        "to": "whisper-models",
+        "filter": ["ggml-large-v3-turbo-q5_0.bin"]
+      },
+      {
+        "from": "resources/embed-models",
+        "to": "embed-models"
+      },
+      {
+        "from": "companion/src/win",
+        "to": "win",
+        "filter": ["probe.ps1", "ocr.ps1"]
+      },
+      {
+        "from": "companion/src/reflex",
+        "to": "win",
+        "filter": ["hands.ps1"]
+      },
+      {
+        "from": "scripts/asset-manifest.json",
+        "to": "asset-manifest.json"
+      },
+      {
+        "from": "vendor/llama",
+        "to": "vendor/llama"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "resources/nexus.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "NEXUS"
+    }
+  }
+}

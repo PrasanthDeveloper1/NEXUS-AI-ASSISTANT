@@ -1,0 +1,480 @@
+{
+  "summary": {
+    "browser_windows": 1,
+    "context_bridge_apis": 3,
+    "explicit_web_preferences": 4,
+    "exposed_api_members": 113,
+    "ipc": {
+      "ambiguous_renderer_transmissions": 0,
+      "dynamic_channel_operations": 4,
+      "literal_channels": 107,
+      "main_handlers": 71,
+      "operations": 113,
+      "paired_renderer_transmissions": 2,
+      "renderer_listeners": 2,
+      "renderer_transmissions": 40,
+      "unpaired_literal_renderer_transmissions": 37
+    },
+    "native_addon_bindings": 0,
+    "preload_entrypoints": 1,
+    "resolved_native_addon_bindings": 0,
+    "resolved_utility_entrypoints": 0,
+    "sender_validation_observations": 3,
+    "utility_processes": 0
+  },
+  "statistics": {
+    "findings": 1063,
+    "invalid_utf8_files": 0,
+    "modules": 0,
+    "nested_asar_containers": 2,
+    "parse_failures": 0,
+    "parsed_javascript_files": 132,
+    "relevant_files": 15554,
+    "skipped_javascript_files": 0,
+    "text_bytes_read": 1729652,
+    "visited_ast_nodes": 261939
+  },
+  "totalChannels": 40,
+  "channels": [
+    {
+      "channel": "home:",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/home/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:settings:get",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:settings:set",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:settings:open",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:shortcut:assist:set",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:capture:toggle",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:capture:state",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:pack:status",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:ai:ready",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:desktop:tour",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:nus-context:status",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:spar:reset",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:deep:query",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:voice:say",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:knot:corner:set",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:knot:pos:set",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:assignment:bench",
+      "handlers": [],
+      "callers": [
+        {
+          "file": "companion/preload.js"
+        }
+      ],
+      "listeners": [],
+      "senders": []
+    },
+    {
+      "channel": "companion:ask",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:mic:pcm",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:ptt:pcm",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:system:pcm",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:mouse:ignore",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:mouse:note",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:touchpad:rects",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:touchpad:seen",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:touchpad:focus",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:keys:release",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:ask",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:warm",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:voice:stop",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:dismiss",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:keep",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:guide:skip",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:strand:arrived",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:knot:at",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:open-pane",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:file:ask",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:log",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:assignment:painted",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/preload.js"
+        }
+      ]
+    },
+    {
+      "channel": "companion:touchpad:event",
+      "handlers": [],
+      "callers": [],
+      "listeners": [],
+      "senders": [
+        {
+          "file": "companion/touch-pad-preload.js"
+        }
+      ]
+    }
+  ]
+}

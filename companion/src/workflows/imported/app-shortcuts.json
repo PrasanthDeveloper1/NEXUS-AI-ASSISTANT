@@ -1,0 +1,825 @@
+{
+  "version": 1,
+  "source": "NEXUS Normalized Windows App Shortcuts",
+  "appCount": 25,
+  "apps": {
+    "windows_shell": {
+      "process": "explorer.exe",
+      "title": "Windows 11 Shell & Explorer",
+      "actions": {
+        "start_menu": {
+          "keys": "win",
+          "desc": "Open Start menu"
+        },
+        "show_desktop": {
+          "keys": "win+d",
+          "desc": "Toggle desktop"
+        },
+        "minimize_all": {
+          "keys": "win+m",
+          "desc": "Minimize all windows"
+        },
+        "restore_all": {
+          "keys": "win+shift+m",
+          "desc": "Restore minimized windows"
+        },
+        "task_view": {
+          "keys": "win+tab",
+          "desc": "Open Task View"
+        },
+        "new_virtual_desktop": {
+          "keys": "win+ctrl+d",
+          "desc": "Create virtual desktop"
+        },
+        "next_virtual_desktop": {
+          "keys": "win+ctrl+right",
+          "desc": "Next virtual desktop"
+        },
+        "prev_virtual_desktop": {
+          "keys": "win+ctrl+left",
+          "desc": "Previous virtual desktop"
+        },
+        "close_virtual_desktop": {
+          "keys": "win+ctrl+f4",
+          "desc": "Close virtual desktop"
+        },
+        "clipboard_history": {
+          "keys": "win+v",
+          "desc": "Open Clipboard History"
+        },
+        "emoji_panel": {
+          "keys": "win+oem_period",
+          "desc": "Open Emoji Panel"
+        },
+        "quick_settings": {
+          "keys": "win+a",
+          "desc": "Open Quick Settings"
+        },
+        "notification_center": {
+          "keys": "win+n",
+          "desc": "Open Notification Center"
+        },
+        "run_dialog": {
+          "keys": "win+r",
+          "desc": "Open Run dialog"
+        },
+        "file_explorer": {
+          "keys": "win+e",
+          "desc": "Open File Explorer"
+        },
+        "task_manager": {
+          "keys": "ctrl+shift+escape",
+          "desc": "Open Task Manager"
+        },
+        "magnifier_on": {
+          "keys": "win+oem_plus",
+          "desc": "Open/Zoom Magnifier"
+        },
+        "narrator_toggle": {
+          "keys": "ctrl+win+enter",
+          "desc": "Toggle Narrator"
+        },
+        "live_captions": {
+          "keys": "win+ctrl+l",
+          "desc": "Toggle Live Captions"
+        },
+        "color_filters": {
+          "keys": "win+ctrl+c",
+          "desc": "Toggle Color Filters"
+        },
+        "new_folder": {
+          "keys": "ctrl+shift+n",
+          "desc": "Create new folder in Explorer"
+        },
+        "rename_selected": {
+          "keys": "f2",
+          "desc": "Rename selected item"
+        },
+        "properties": {
+          "keys": "alt+enter",
+          "desc": "Open Properties dialog"
+        },
+        "address_bar": {
+          "keys": "ctrl+l",
+          "desc": "Focus address bar"
+        },
+        "search_box": {
+          "keys": "ctrl+f",
+          "desc": "Focus folder search box"
+        },
+        "permanent_delete": {
+          "keys": "shift+delete",
+          "desc": "Permanently delete selected item (requires confirmation)"
+        }
+      }
+    },
+    "chrome.exe": {
+      "title": "Google Chrome",
+      "actions": {
+        "new_tab": {
+          "keys": "ctrl+t",
+          "desc": "New tab"
+        },
+        "close_tab": {
+          "keys": "ctrl+w",
+          "desc": "Close tab"
+        },
+        "reopen_tab": {
+          "keys": "ctrl+shift+t",
+          "desc": "Reopen closed tab"
+        },
+        "next_tab": {
+          "keys": "ctrl+tab",
+          "desc": "Next tab"
+        },
+        "prev_tab": {
+          "keys": "ctrl+shift+tab",
+          "desc": "Previous tab"
+        },
+        "new_incognito": {
+          "keys": "ctrl+shift+n",
+          "desc": "Incognito window"
+        },
+        "address_bar": {
+          "keys": "ctrl+l",
+          "desc": "Focus address bar"
+        },
+        "find_in_page": {
+          "keys": "ctrl+f",
+          "desc": "Find on page"
+        },
+        "bookmark_page": {
+          "keys": "ctrl+d",
+          "desc": "Bookmark current page"
+        },
+        "bookmarks_manager": {
+          "keys": "ctrl+shift+o",
+          "desc": "Bookmarks manager"
+        },
+        "history": {
+          "keys": "ctrl+h",
+          "desc": "Open history"
+        },
+        "downloads": {
+          "keys": "ctrl+j",
+          "desc": "Open downloads"
+        },
+        "devtools": {
+          "keys": "ctrl+shift+i",
+          "desc": "Toggle DevTools"
+        },
+        "zoom_in": {
+          "keys": "ctrl+oem_plus",
+          "desc": "Zoom in"
+        },
+        "zoom_out": {
+          "keys": "ctrl+oem_minus",
+          "desc": "Zoom out"
+        },
+        "zoom_reset": {
+          "keys": "ctrl+0",
+          "desc": "Reset zoom"
+        },
+        "reload": {
+          "keys": "ctrl+r",
+          "desc": "Reload page"
+        }
+      }
+    },
+    "msedge.exe": {
+      "title": "Microsoft Edge",
+      "actions": {
+        "new_tab": {
+          "keys": "ctrl+t",
+          "desc": "New tab"
+        },
+        "close_tab": {
+          "keys": "ctrl+w",
+          "desc": "Close tab"
+        },
+        "reopen_tab": {
+          "keys": "ctrl+shift+t",
+          "desc": "Reopen closed tab"
+        },
+        "address_bar": {
+          "keys": "ctrl+l",
+          "desc": "Focus address bar"
+        },
+        "find_in_page": {
+          "keys": "ctrl+f",
+          "desc": "Find on page"
+        },
+        "history": {
+          "keys": "ctrl+h",
+          "desc": "History"
+        },
+        "downloads": {
+          "keys": "ctrl+j",
+          "desc": "Downloads"
+        },
+        "read_aloud": {
+          "keys": "ctrl+shift+u",
+          "desc": "Toggle Read Aloud"
+        }
+      }
+    },
+    "firefox.exe": {
+      "title": "Mozilla Firefox",
+      "actions": {
+        "new_tab": {
+          "keys": "ctrl+t",
+          "desc": "New tab"
+        },
+        "close_tab": {
+          "keys": "ctrl+w",
+          "desc": "Close tab"
+        },
+        "reopen_tab": {
+          "keys": "ctrl+shift+t",
+          "desc": "Reopen closed tab"
+        },
+        "private_window": {
+          "keys": "ctrl+shift+p",
+          "desc": "New Private Window"
+        },
+        "address_bar": {
+          "keys": "ctrl+l",
+          "desc": "Focus address bar"
+        },
+        "downloads": {
+          "keys": "ctrl+shift+y",
+          "desc": "Open Downloads"
+        }
+      }
+    },
+    "code.exe": {
+      "title": "Visual Studio Code",
+      "actions": {
+        "command_palette": {
+          "keys": "ctrl+shift+p",
+          "desc": "Command Palette"
+        },
+        "quick_open": {
+          "keys": "ctrl+p",
+          "desc": "Quick Open file"
+        },
+        "search_files": {
+          "keys": "ctrl+shift+f",
+          "desc": "Search across files"
+        },
+        "toggle_terminal": {
+          "keys": "ctrl+oem_3",
+          "desc": "Toggle integrated terminal"
+        },
+        "toggle_sidebar": {
+          "keys": "ctrl+b",
+          "desc": "Toggle primary sidebar"
+        },
+        "save": {
+          "keys": "ctrl+s",
+          "desc": "Save file"
+        },
+        "format_doc": {
+          "keys": "shift+alt+f",
+          "desc": "Format document"
+        },
+        "split_editor": {
+          "keys": "ctrl+oem_5",
+          "desc": "Split editor"
+        },
+        "source_control": {
+          "keys": "ctrl+shift+g",
+          "desc": "Open Source Control view"
+        }
+      }
+    },
+    "winword.exe": {
+      "title": "Microsoft Word",
+      "actions": {
+        "new_doc": {
+          "keys": "ctrl+n",
+          "desc": "New document"
+        },
+        "save": {
+          "keys": "ctrl+s",
+          "desc": "Save document"
+        },
+        "find": {
+          "keys": "ctrl+f",
+          "desc": "Navigation / Find"
+        },
+        "replace": {
+          "keys": "ctrl+h",
+          "desc": "Find and Replace"
+        },
+        "bold": {
+          "keys": "ctrl+b",
+          "desc": "Bold"
+        },
+        "italic": {
+          "keys": "ctrl+i",
+          "desc": "Italic"
+        },
+        "underline": {
+          "keys": "ctrl+u",
+          "desc": "Underline"
+        },
+        "undo": {
+          "keys": "ctrl+z",
+          "desc": "Undo"
+        },
+        "redo": {
+          "keys": "ctrl+y",
+          "desc": "Redo"
+        },
+        "print": {
+          "keys": "ctrl+p",
+          "desc": "Print / Export PDF view"
+        }
+      }
+    },
+    "excel.exe": {
+      "title": "Microsoft Excel",
+      "actions": {
+        "new_workbook": {
+          "keys": "ctrl+n",
+          "desc": "New workbook"
+        },
+        "save": {
+          "keys": "ctrl+s",
+          "desc": "Save workbook"
+        },
+        "find": {
+          "keys": "ctrl+f",
+          "desc": "Find in sheet"
+        },
+        "autosum": {
+          "keys": "alt+oem_plus",
+          "desc": "Insert AutoSum"
+        },
+        "create_table": {
+          "keys": "ctrl+t",
+          "desc": "Create Table"
+        },
+        "toggle_filter": {
+          "keys": "ctrl+shift+l",
+          "desc": "Toggle AutoFilter"
+        },
+        "new_sheet": {
+          "keys": "shift+f11",
+          "desc": "Insert new worksheet"
+        },
+        "chart_sheet": {
+          "keys": "f11",
+          "desc": "Create chart"
+        }
+      }
+    },
+    "powerpnt.exe": {
+      "title": "Microsoft PowerPoint",
+      "actions": {
+        "new_slide": {
+          "keys": "ctrl+m",
+          "desc": "New slide"
+        },
+        "start_slideshow": {
+          "keys": "f5",
+          "desc": "Start presentation from beginning"
+        },
+        "current_slide": {
+          "keys": "shift+f5",
+          "desc": "Start presentation from current slide"
+        },
+        "duplicate_slide": {
+          "keys": "ctrl+d",
+          "desc": "Duplicate slide"
+        },
+        "save": {
+          "keys": "ctrl+s",
+          "desc": "Save presentation"
+        }
+      }
+    },
+    "outlook.exe": {
+      "title": "Microsoft Outlook",
+      "actions": {
+        "new_email": {
+          "keys": "ctrl+n",
+          "desc": "Compose new message"
+        },
+        "reply": {
+          "keys": "ctrl+r",
+          "desc": "Reply to email"
+        },
+        "reply_all": {
+          "keys": "ctrl+shift+r",
+          "desc": "Reply all"
+        },
+        "forward": {
+          "keys": "ctrl+f",
+          "desc": "Forward email"
+        },
+        "mail_view": {
+          "keys": "ctrl+1",
+          "desc": "Switch to Mail"
+        },
+        "calendar_view": {
+          "keys": "ctrl+2",
+          "desc": "Switch to Calendar"
+        },
+        "contacts_view": {
+          "keys": "ctrl+3",
+          "desc": "Switch to People"
+        },
+        "search_mail": {
+          "keys": "ctrl+e",
+          "desc": "Focus Outlook search"
+        }
+      }
+    },
+    "notepad.exe": {
+      "title": "Windows Notepad",
+      "actions": {
+        "new_tab": {
+          "keys": "ctrl+n",
+          "desc": "New tab"
+        },
+        "save": {
+          "keys": "ctrl+s",
+          "desc": "Save file"
+        },
+        "save_as": {
+          "keys": "ctrl+shift+s",
+          "desc": "Save As"
+        },
+        "find": {
+          "keys": "ctrl+f",
+          "desc": "Find"
+        },
+        "replace": {
+          "keys": "ctrl+h",
+          "desc": "Replace"
+        },
+        "zoom_in": {
+          "keys": "ctrl+oem_plus",
+          "desc": "Zoom in"
+        },
+        "zoom_out": {
+          "keys": "ctrl+oem_minus",
+          "desc": "Zoom out"
+        }
+      }
+    },
+    "windowsterminal.exe": {
+      "title": "Windows Terminal",
+      "actions": {
+        "new_tab": {
+          "keys": "ctrl+shift+t",
+          "desc": "New shell tab"
+        },
+        "close_tab": {
+          "keys": "ctrl+shift+w",
+          "desc": "Close pane/tab"
+        },
+        "split_right": {
+          "keys": "alt+shift+oem_plus",
+          "desc": "Split pane vertically"
+        },
+        "split_down": {
+          "keys": "alt+shift+oem_minus",
+          "desc": "Split pane horizontally"
+        },
+        "find": {
+          "keys": "ctrl+shift+f",
+          "desc": "Find in terminal"
+        },
+        "copy": {
+          "keys": "ctrl+shift+c",
+          "desc": "Copy selection"
+        },
+        "paste": {
+          "keys": "ctrl+shift+v",
+          "desc": "Paste"
+        }
+      }
+    },
+    "whatsapp.exe": {
+      "title": "WhatsApp Desktop",
+      "actions": {
+        "new_chat": {
+          "keys": "ctrl+n",
+          "desc": "Start new chat"
+        },
+        "search_chats": {
+          "keys": "ctrl+f",
+          "desc": "Search chats"
+        },
+        "search_in_chat": {
+          "keys": "ctrl+shift+f",
+          "desc": "Search messages inside chat"
+        },
+        "next_chat": {
+          "keys": "ctrl+tab",
+          "desc": "Next chat"
+        },
+        "prev_chat": {
+          "keys": "ctrl+shift+tab",
+          "desc": "Previous chat"
+        },
+        "archive_chat": {
+          "keys": "ctrl+e",
+          "desc": "Archive chat"
+        }
+      }
+    },
+    "ms-teams.exe": {
+      "title": "Microsoft Teams",
+      "actions": {
+        "search": {
+          "keys": "ctrl+e",
+          "desc": "Search Teams"
+        },
+        "new_chat": {
+          "keys": "ctrl+n",
+          "desc": "New chat"
+        },
+        "toggle_mute": {
+          "keys": "ctrl+shift+m",
+          "desc": "Toggle mic mute in call"
+        },
+        "toggle_camera": {
+          "keys": "ctrl+shift+o",
+          "desc": "Toggle camera in call"
+        },
+        "raise_hand": {
+          "keys": "ctrl+shift+k",
+          "desc": "Raise/lower hand"
+        },
+        "activity": {
+          "keys": "ctrl+1",
+          "desc": "Open Activity"
+        },
+        "chat": {
+          "keys": "ctrl+2",
+          "desc": "Open Chat"
+        },
+        "calendar": {
+          "keys": "ctrl+4",
+          "desc": "Open Calendar"
+        }
+      }
+    },
+    "discord.exe": {
+      "title": "Discord",
+      "actions": {
+        "quick_switcher": {
+          "keys": "ctrl+k",
+          "desc": "Quick switcher"
+        },
+        "toggle_mute": {
+          "keys": "ctrl+shift+m",
+          "desc": "Mute microphone"
+        },
+        "toggle_deafen": {
+          "keys": "ctrl+shift+d",
+          "desc": "Toggle deafen"
+        },
+        "search": {
+          "keys": "ctrl+f",
+          "desc": "Search channel"
+        }
+      }
+    },
+    "slack.exe": {
+      "title": "Slack",
+      "actions": {
+        "quick_switcher": {
+          "keys": "ctrl+k",
+          "desc": "Jump to channel/DM"
+        },
+        "search": {
+          "keys": "ctrl+g",
+          "desc": "Search workspace"
+        },
+        "new_message": {
+          "keys": "ctrl+n",
+          "desc": "Compose message"
+        },
+        "threads": {
+          "keys": "ctrl+shift+t",
+          "desc": "Open Threads"
+        }
+      }
+    },
+    "spotify.exe": {
+      "title": "Spotify",
+      "actions": {
+        "play_pause": {
+          "keys": "space",
+          "desc": "Play or pause track"
+        },
+        "next_track": {
+          "keys": "ctrl+right",
+          "desc": "Next track"
+        },
+        "prev_track": {
+          "keys": "ctrl+left",
+          "desc": "Previous track"
+        },
+        "search": {
+          "keys": "ctrl+k",
+          "desc": "Search Spotify"
+        },
+        "volume_up": {
+          "keys": "ctrl+up",
+          "desc": "Increase Spotify volume"
+        },
+        "volume_down": {
+          "keys": "ctrl+down",
+          "desc": "Decrease Spotify volume"
+        },
+        "like_song": {
+          "keys": "alt+shift+b",
+          "desc": "Like current song"
+        }
+      }
+    },
+    "vlc.exe": {
+      "title": "VLC Media Player",
+      "actions": {
+        "play_pause": {
+          "keys": "space",
+          "desc": "Play or pause"
+        },
+        "fullscreen": {
+          "keys": "f",
+          "desc": "Toggle fullscreen"
+        },
+        "mute": {
+          "keys": "m",
+          "desc": "Mute audio"
+        },
+        "open_file": {
+          "keys": "ctrl+o",
+          "desc": "Open media file"
+        },
+        "faster": {
+          "keys": "oem_4",
+          "desc": "Playback speed up/normal"
+        }
+      }
+    },
+    "obs64.exe": {
+      "title": "OBS Studio",
+      "actions": {
+        "settings": {
+          "keys": "ctrl+comma",
+          "desc": "Open OBS settings"
+        },
+        "toggle_mute_hint": {
+          "keys": "space",
+          "desc": "UI control focus action"
+        }
+      }
+    },
+    "mspaint.exe": {
+      "title": "Microsoft Paint",
+      "actions": {
+        "new_canvas": {
+          "keys": "ctrl+n",
+          "desc": "New canvas"
+        },
+        "open": {
+          "keys": "ctrl+o",
+          "desc": "Open image"
+        },
+        "save": {
+          "keys": "ctrl+s",
+          "desc": "Save image"
+        },
+        "resize": {
+          "keys": "ctrl+w",
+          "desc": "Resize and skew dialog"
+        },
+        "undo": {
+          "keys": "ctrl+z",
+          "desc": "Undo"
+        }
+      }
+    },
+    "photos.exe": {
+      "title": "Windows Photos",
+      "actions": {
+        "next_photo": {
+          "keys": "right",
+          "desc": "Next photo"
+        },
+        "prev_photo": {
+          "keys": "left",
+          "desc": "Previous photo"
+        },
+        "edit_photo": {
+          "keys": "ctrl+e",
+          "desc": "Edit image"
+        },
+        "rotate": {
+          "keys": "ctrl+r",
+          "desc": "Rotate 90 deg"
+        },
+        "zoom_in": {
+          "keys": "ctrl+oem_plus",
+          "desc": "Zoom in"
+        },
+        "zoom_out": {
+          "keys": "ctrl+oem_minus",
+          "desc": "Zoom out"
+        }
+      }
+    },
+    "snippingtool.exe": {
+      "title": "Snipping Tool",
+      "actions": {
+        "new_snip": {
+          "keys": "ctrl+n",
+          "desc": "New capture"
+        },
+        "save": {
+          "keys": "ctrl+s",
+          "desc": "Save capture"
+        },
+        "copy": {
+          "keys": "ctrl+c",
+          "desc": "Copy capture to clipboard"
+        }
+      }
+    },
+    "systemsettings.exe": {
+      "title": "Windows Settings",
+      "actions": {
+        "search_settings": {
+          "keys": "ctrl+f",
+          "desc": "Focus Settings search box"
+        },
+        "go_back": {
+          "keys": "alt+left",
+          "desc": "Go back in Settings"
+        }
+      }
+    },
+    "calculatorapp.exe": {
+      "title": "Windows Calculator",
+      "actions": {
+        "standard_mode": {
+          "keys": "alt+1",
+          "desc": "Standard calculator"
+        },
+        "scientific_mode": {
+          "keys": "alt+2",
+          "desc": "Scientific calculator"
+        },
+        "programmer_mode": {
+          "keys": "alt+3",
+          "desc": "Programmer calculator"
+        },
+        "clear": {
+          "keys": "escape",
+          "desc": "Clear"
+        }
+      }
+    },
+    "taskmgr.exe": {
+      "title": "Windows Task Manager",
+      "actions": {
+        "search_process": {
+          "keys": "alt+f",
+          "desc": "Search processes"
+        },
+        "end_task": {
+          "keys": "delete",
+          "desc": "End selected task"
+        },
+        "run_new_task": {
+          "keys": "alt+n",
+          "desc": "Run new task"
+        }
+      }
+    },
+    "magnify.exe": {
+      "title": "Windows Magnifier",
+      "actions": {
+        "zoom_in": {
+          "keys": "win+oem_plus",
+          "desc": "Zoom in"
+        },
+        "zoom_out": {
+          "keys": "win+oem_minus",
+          "desc": "Zoom out"
+        },
+        "close_magnifier": {
+          "keys": "win+escape",
+          "desc": "Exit Magnifier"
+        }
+      }
+    }
+  }
+}

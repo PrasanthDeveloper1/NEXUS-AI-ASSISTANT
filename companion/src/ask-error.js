@@ -1,0 +1,78 @@
+'use strict';
+
+// A failed ask, in one sentence the person can act on. Feedback 2026-10-23 to
+// 10-27 (#21, #82, #92, #98, #116, #120) was the bubble printing provider JSON:
+// Gemini 429 quota, Gemini 503 high demand, a Claude Code 402 credits error,
+// "fetch failed". The raw text still goes to the log and to "Tell Prasanth";
+// only the bubble gets this.
+//
+// Pure, no Electron: the guide, Hands, the assignment helper and index.js all
+// call it. get-started.js keeps its own words for the key box ("paste it here").
+
+const NAMES = { local: 'Local AI (Standalone C++ / CUDA)', groq: 'Groq', gemini: 'Gemini', anthropic: 'Anthropic', openai: 'OpenAI', nvidia: 'Nvidia', cli: 'Claude Code', 'claude-code': 'Claude Code', 'claude (desktop)': 'Claude Code' };
+
+const NET = /ENOTFOUND|EAI_AGAIN|ECONNREFUSED|ECONNRESET|ETIMEDOUT|fetch failed|connection error|network|getaddrinfo|socket hang up|not running on port 11435/i;
+const SIGNED_OUT = /cli_not_logged_in|not logged in|\/login|failed to authenticate|oauth|session expired/i;
+
+// Who answered, from the provider id, or from the error text when the caller
+// does not know (a Claude Code error starts "cli_", Gemini names its host).
+function providerName(provider, text) {
+  const p = String(provider || '').toLowerCase();
+  if (NAMES[p]) return NAMES[p];
+  if (/^cli_|claude code/i.test(text)) return 'Claude Code';
+  if (/generativelanguage|gemini/i.test(text)) return 'Gemini';
+  if (/anthropic|x-api-key/i.test(text)) return 'Anthropic';
+  if (/nvidia|nvapi/i.test(text)) return 'Nvidia';
+  return '';
+}
+
+function plainAskError(provider, raw) {
+  const text = String((raw && raw.message) || raw || '');
+  const name = providerName(provider, text);
+  const who = name || 'the AI';
+  const Who = name || 'The AI';
+  const keys = 'Settings > Keys';
+  // Already one of ours (the no-key copy, a spend cap): keep it.
+  if (/^No AI is set up/i.test(text)) return text;
+  if (/is turned off in Settings\./i.test(text)) return text;
+  if (name === 'Local AI (Standalone C++ / CUDA)' && /^(?:Local (?:model|inference)|The local vision projector|Model verification|Automatic verification)/i.test(text)) return text;
+  if (name === NAMES.local) {
+    if (/aborted|AbortError/i.test(text)) return 'Stopped.';
+    if (/context|too many tokens/i.test(text)) return 'Local AI ran out of context. Try a smaller screen selection or shorter request.';
+    if (/out of memory|allocat|VRAM/i.test(text)) return 'Local AI could not allocate memory. Close other demanding apps and retry.';
+    if (/projector|mmproj|image input/i.test(text)) return 'Local vision is unavailable. Check that the model and vision projector match.';
+    if (/port is in use|output limit|produced no answer/i.test(text)) return text;
+    if (/timeout|timed out/i.test(text)) return 'Local AI timed out. Check local engine status and available memory.';
+    if (NET.test(text)) return 'The local inference engine is unreachable on port 11435. Check its status in Settings.';
+    return 'Local AI did not return a usable answer. Check model and runtime status in Settings.';
+  }
+  if (/no_ai/i.test(text)) return 'No AI is set up yet. Add a free Gemini key in ' + keys + ', or sign in to Claude Code.';
+  if (/aborted|AbortError/i.test(text)) return 'Stopped.';
+  if (SIGNED_OUT.test(text)) return 'Claude Code is signed out on this computer. Open a terminal, run claude, then /login, and ask me again.';
+  if (NET.test(text)) {
+    if (name === 'Local AI (Standalone C++ / CUDA)') return 'Local AI is still starting or not responding on port 11435. Wait a moment or check Local AI in Settings > Keys.';
+    return 'I could not reach ' + who + '. Check your internet and ask again.';
+  }
+  // Before the quota check: Anthropic's credit error mentions billing too.
+  if (/\b402\b|more credits|credit balance|insufficient.{0,12}credit|out of credits/i.test(text)) {
+    return Who + ' is out of credits on this account. Add credit there, or use a free Gemini key in ' + keys + '.';
+  }
+  if (/cli_spend_limit|usage limit/i.test(text)) return 'Claude Code is out of usage on your plan for now. Try again later, or add a free Gemini key in ' + keys + '.';
+  if (/\b429\b|RESOURCE_EXHAUSTED|quota|rate.?limit|too many requests/i.test(text)) {
+    if (name === 'Gemini') return 'Your free Gemini key hit its limit. Wait a minute and ask again. If it keeps happening, today\'s free asks are used up; they come back tomorrow.';
+    return Who + ' hit its usage limit. Wait a minute and ask again.';
+  }
+  if (/\b50[234]\b|\b529\b|UNAVAILABLE|overloaded|high demand|temporarily/i.test(text)) return Who + ' is busy right now. Ask again in a few seconds.';
+  if (/timed? ?out|cli_timeout|deadline/i.test(text)) return Who + ' took too long to answer. Ask again.';
+  if (/API key not valid|API_KEY_INVALID|invalid.{0,12}(api.?)?key|authentication|unauthori[sz]ed|\b401\b/i.test(text)) return Who + ' did not accept your key. Check it in ' + keys + '; the Test button there says what is wrong.';
+  if (/PERMISSION_DENIED|SERVICE_DISABLED|forbidden|\b403\b/i.test(text)) return Who + ' refused this key. Check it in ' + keys + '.';
+  if (/location|region|not supported in your/i.test(text)) return 'Gemini\'s free key does not work where you are. Claude Code or an Anthropic key in ' + keys + ' works instead.';
+  if (/\b404\b|not found|no longer available/i.test(text)) return Who + ' no longer offers the model NEXUS asked for. Use another key in ' + keys + ' for now.';
+  if (/exceeds? the available context size|context length|maximum context length|too many tokens/i.test(text)) return name === 'Local AI (Standalone C++ / CUDA)' ? 'The local model ran out of context space for this screen. NEXUS needs a larger local context or a shorter screen prompt.' : Who + ' received too much text at once. Ask a shorter question.';
+  if (/SAFETY|blocked|content policy|refus/i.test(text)) return Who + ' would not answer that one. Try asking another way.';
+  if (/incomplete model reply|max_tokens|MAX_TOKENS/i.test(text)) return 'The answer got cut off. Ask again, or ask for less at once.';
+  if (/empty reply/i.test(text)) return Who + ' sent back nothing. Ask again.';
+  return 'Something went wrong getting an answer from ' + who + '. Check your connection or key in ' + keys + ' and try again.';
+}
+
+module.exports = { plainAskError, providerName };

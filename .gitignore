@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+# Local runtime binaries, AI weights, and user-learned skill caches
+vendor/llama/
+Local LLM/
+app-skills/
+companion/chrome-profile/
+resources/browser-use-venv/
+resources/omniparser-venv/
+resources/omniparser/weights/
+resources/omniparser/hf-cache/
+resources/flaui-reader/bin/
+resources/flaui-reader/obj/
+resources/flaui-reader/publish/
+
+# Production builds
+dist/
+
+# Development profiles and temporary caches
+dev-profile/
+*.tmp
+*.bak
+*.log
+
+# OS artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# REA Evidence Bundles (large binary/JSON data)
+rea-evidence.json
+
+# Backtest ephemeral runtime folders (latest/ stays browsable)
+back test/sandbox-home/
+back test/results/
+
+# Speech & embedding model weights (large binaries / >100 MB GitHub limit)
+resources/whisper-models/*.bin
+vendor/whisper-models/*.bin
+resources/embed-models/**/*.onnx
+vendor/embed-models/**/*.onnx
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+
